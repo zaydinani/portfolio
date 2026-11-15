@@ -1,0 +1,170 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { FadeIn } from "./fade-in";
+import { Circled } from "./scribble";
+import { Button, Container, Label } from "./ui";
+
+/* Small flat illustrations: soft fill, outline in the text color, green accents. */
+const outline = "var(--fg)";
+const fill = "var(--subtle)";
+const green = "var(--accent)";
+
+function Art({ children }: { children: ReactNode }) {
+  return (
+    <svg
+      viewBox="0 0 72 72"
+      width="72"
+      height="72"
+      fill="none"
+      stroke={outline}
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="transition-transform duration-500 ease-out group-hover:-rotate-3 group-hover:scale-105"
+      aria-hidden
+    >
+      {children}
+    </svg>
+  );
+}
+
+const WebsiteArt = () => (
+  <Art>
+    <rect x="6" y="12" width="52" height="40" rx="5" fill={fill} />
+    <path d="M6 22h52" />
+    <circle cx="12" cy="17" r="1.3" fill={outline} stroke="none" />
+    <circle cx="17" cy="17" r="1.3" fill={outline} stroke="none" />
+    <rect x="12" y="28" width="20" height="16" rx="2" fill={green} />
+    <path d="M38 30h14M38 36h14M38 42h8" />
+    <path d="M48 46l16 6-7 3-3 7-6-16Z" fill={outline} />
+  </Art>
+);
+
+const SeoArt = () => (
+  <Art>
+    <circle cx="30" cy="30" r="20" fill={fill} />
+    <path d="M45 45l17 17" strokeWidth="5" />
+    <path d="M19 38l8-8 6 5 9-11" stroke={green} strokeWidth="3.5" />
+    <path d="M36 24h6v6" stroke={green} strokeWidth="3.5" />
+  </Art>
+);
+
+const DesignArt = () => (
+  <Art>
+    <path
+      d="M36 8C19 8 7 20 7 36s12 28 28 28c5 0 7-3 5-7s-1-8 5-8h8c8 0 12-5 12-12C65 19 52 8 36 8Z"
+      fill={fill}
+    />
+    <circle cx="22" cy="30" r="4" fill={green} />
+    <circle cx="34" cy="21" r="4" fill={outline} />
+    <circle cx="47" cy="27" r="4" fill="var(--muted)" />
+    <circle cx="23" cy="44" r="4" fill={green} opacity=".55" />
+  </Art>
+);
+
+const MoreArt = () => (
+  <Art>
+    <circle cx="36" cy="36" r="26" fill={fill} />
+    <path d="M36 24v24M24 36h24" stroke={green} strokeWidth="4" />
+  </Art>
+);
+
+export const SaasArt = () => (
+  <svg viewBox="0 0 72 72" width="72" height="72" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <path d="M36 10l26 12-26 12-26-12 26-12Z" fill={green} stroke={outline} />
+    <path d="M10 34l26 12 26-12" stroke="var(--band-fg)" />
+    <path d="M10 46l26 12 26-12" stroke="var(--band-fg)" />
+  </svg>
+);
+
+const items = [
+  {
+    title: "Website development",
+    text: "Our clients get around 30% more customers once their business is online with a site built to convert visitors into enquiries.",
+    art: WebsiteArt,
+    column: 0,
+  },
+  {
+    title: "SEO",
+    text: "Get found on Google without paying for every click. You get organic clients who are already searching for what you sell.",
+    art: SeoArt,
+    column: 1,
+  },
+  {
+    title: "Design",
+    text: "Clean, simple design that makes your brand feel trusted and easy to understand, on every screen.",
+    art: DesignArt,
+    column: 0,
+  },
+  {
+    title: "...and more",
+    text: "Booking, ordering, automation. Tell me what slows your business down and we'll fix it.",
+    art: MoreArt,
+    column: 1,
+  },
+];
+
+function HelpCard({ item, i }: { item: (typeof items)[number]; i: number }) {
+  const Art = item.art;
+  return (
+    <FadeIn delay={i * 0.08}>
+      <Link href="/contact" className="card group block bg-surface p-8 hover:bg-surface-hover">
+        <Art />
+        <h3 className="mt-7 text-xl font-semibold tracking-tight">{item.title}</h3>
+        <p className="mt-3 text-sm leading-relaxed text-muted">{item.text}</p>
+        <p className="mt-6 flex items-center gap-2 text-sm font-medium">
+          <span className="link-slide">Get started</span>
+          <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </p>
+      </Link>
+    </FadeIn>
+  );
+}
+
+/** `footer` renders under the blocks (e.g. the "Work with Quasart" button on the home page). */
+export function HelpSection({ footer }: { footer?: ReactNode } = {}) {
+  return (
+    <Container className="py-24">
+      <FadeIn>
+        <Label>How we help</Label>
+        <h2 className="mt-4 text-4xl font-semibold leading-[1.1] tracking-tight md:text-5xl">
+          How can we <Circled>help</Circled>
+          <br />
+          your business?
+        </h2>
+      </FadeIn>
+
+      {/* Two staggered columns */}
+      <div className="mt-14 grid gap-6 md:grid-cols-2">
+        {[0, 1].map((col) => (
+          <div key={col} className={`flex flex-col gap-6 ${col === 1 ? "md:mt-16" : ""}`}>
+            {items.map((item, i) => item.column === col && <HelpCard key={item.title} item={item} i={i} />)}
+          </div>
+        ))}
+      </div>
+
+      {/* SaaS band */}
+      <FadeIn className="mt-6">
+        <div className="group flex flex-col gap-8 rounded-xl bg-band p-8 text-band-fg md:flex-row md:items-center md:justify-between md:p-10">
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:gap-8">
+            <div className="transition-transform duration-500 ease-out group-hover:-rotate-3 group-hover:scale-105">
+              <SaasArt />
+            </div>
+            <div className="max-w-xl">
+              <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent">SaaS</p>
+              <h3 className="mt-2 text-2xl font-semibold tracking-tight">Have an idea for software?</h3>
+              <p className="mt-2 text-band-fg/65">
+                We design, build, and launch SaaS products, from the first working version to your first paying users.
+              </p>
+            </div>
+          </div>
+          <Button href="/contact" variant="accent" className="shrink-0 self-start md:self-center">
+            Talk about your idea
+          </Button>
+        </div>
+      </FadeIn>
+
+      {footer && <FadeIn className="mt-10">{footer}</FadeIn>}
+    </Container>
+  );
+}

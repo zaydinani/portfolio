@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder photo. Replace with a real photo (portrait, about 4:5). -->
+  <rect width="800" height="1000" fill="#F7F4EF"/>
+  <path d="M120 720 330 420l120 170 90-110 160 240Z" fill="#0F172A" fill-opacity=".85"/><circle cx="560" cy="300" r="60" fill="#22C55E"/>
+  <text x="400" y="900" text-anchor="middle" font-size="40" fill="#0F172A" fill-opacity=".7">Your travels</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1300" viewBox="0 0 600 1300" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder phone screenshot 2. Replace with a real screenshot (phone proportions). -->
+  <rect width="600" height="1300" fill="#F7F4EF"/>
+  <rect x="230" y="28" width="140" height="34" rx="17" fill="#0F172A"/>
+  <text x="44" y="150" font-size="48" font-weight="700" fill="#0F172A">Now reading</text>
+  <rect x="150" y="210" width="300" height="450" rx="18" fill="#0F172A"/><rect x="44" y="730" width="512" height="22" rx="11" fill="#E5E0D8"/><rect x="44" y="730" width="330" height="22" rx="11" fill="#22C55E"/><text x="44" y="820" font-size="34" fill="#6B7280">Page 214 of 330</text><rect x="44" y="900" width="512" height="90" rx="18" fill="#0F172A"/><text x="200" y="958" font-size="34" font-weight="700" fill="#F7F4EF">Update progress</text>
+</svg>

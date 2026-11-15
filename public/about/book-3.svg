@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder photo. Replace with a real photo (portrait, about 4:5). -->
+  <rect width="800" height="1000" fill="#0F172A"/>
+  <path d="M400 400c-60-40-140-50-210-50v320c70 0 150 10 210 50 60-40 140-50 210-50V350c-70 0-150 10-210 50Z" fill="none" stroke="#F7F4EF" stroke-width="16" stroke-linejoin="round"/><path d="M400 400v320" stroke="#22C55E" stroke-width="16"/>
+  <text x="400" y="900" text-anchor="middle" font-size="40" fill="#F7F4EF" fill-opacity=".7">Book</text>
+</svg>

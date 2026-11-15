@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder photo. Replace with a real photo (portrait, about 4:5). -->
+  <rect width="800" height="1000" fill="#EFEAE2"/>
+  <rect x="190" y="420" width="420" height="220" rx="110" fill="none" stroke="#0F172A" stroke-width="16"/><path d="M300 490v80M260 530h80" stroke="#0F172A" stroke-width="16" stroke-linecap="round"/><circle cx="500" cy="500" r="18" fill="#22C55E"/><circle cx="540" cy="550" r="18" fill="#0F172A"/>
+  <text x="400" y="900" text-anchor="middle" font-size="40" fill="#0F172A" fill-opacity=".7">Game</text>
+</svg>

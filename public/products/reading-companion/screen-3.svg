@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1300" viewBox="0 0 600 1300" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder phone screenshot 3. Replace with a real screenshot (phone proportions). -->
+  <rect width="600" height="1300" fill="#F7F4EF"/>
+  <rect x="230" y="28" width="140" height="34" rx="17" fill="#0F172A"/>
+  <text x="44" y="150" font-size="48" font-weight="700" fill="#0F172A">Notes</text>
+  <rect x="44" y="210" width="512" height="220" rx="18" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="3"/><rect x="44" y="210" width="8" height="220" fill="#22C55E"/><rect x="80" y="250" width="420" height="20" rx="10" fill="#0F172A" fill-opacity=".7"/><rect x="80" y="290" width="360" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/><rect x="80" y="330" width="260" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/>
+<rect x="44" y="460" width="512" height="220" rx="18" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="3"/><rect x="44" y="460" width="8" height="220" fill="#22C55E"/><rect x="80" y="500" width="420" height="20" rx="10" fill="#0F172A" fill-opacity=".7"/><rect x="80" y="540" width="360" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/><rect x="80" y="580" width="260" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/>
+<rect x="44" y="710" width="512" height="220" rx="18" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="3"/><rect x="44" y="710" width="8" height="220" fill="#22C55E"/><rect x="80" y="750" width="420" height="20" rx="10" fill="#0F172A" fill-opacity=".7"/><rect x="80" y="790" width="360" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/><rect x="80" y="830" width="260" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/>
+<rect x="44" y="960" width="512" height="220" rx="18" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="3"/><rect x="44" y="960" width="8" height="220" fill="#22C55E"/><rect x="80" y="1000" width="420" height="20" rx="10" fill="#0F172A" fill-opacity=".7"/><rect x="80" y="1040" width="360" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/><rect x="80" y="1080" width="260" height="20" rx="10" fill="#0F172A" fill-opacity=".4"/>
+</svg>

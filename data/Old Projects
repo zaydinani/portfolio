@@ -1,0 +1,304 @@
+{
+  "Luxehaven": {
+    "name": "Luxehaven",
+    "url": "https://luxehaven.infinityfreeapp.com/",
+    "release": "2024",
+    "tools": "6",
+    "duration": "2",
+    "type": "Agency",
+    "projectLogo": "/projects/luxehaven/logo.svg",
+    "projectCover": "/projects/luxehaven/desktop/screenshot 1.webp",
+    "projectThumbnail": "/projects/luxehaven/lp.webp",
+    "projectHeader": "Luxehaven is a sleek and modern website we designed and developed for a high-end interior design and renovation agency. Our goal was to create an online presence that reflects their elegance and professionalism.",
+    "projectProblem": "Luxehaven needed a website that showcased their expertise in interior design while offering a seamless user experience. They required a visually appealing, fast, and responsive platform to attract potential clients.",
+    "projectSolution": "We crafted a visually stunning and user-friendly website that highlights Luxehaven’s services, portfolio, and client testimonials. Using modern web technologies, we ensured a fast and responsive experience across all devices.",
+    "approach": [
+      "Collaborating closely with Luxehaven to understand their brand identity and vision.",
+      "Designing an intuitive and elegant UI/UX that enhances user engagement.",
+      "Developing a fast, responsive, and SEO-optimized website for maximum reach."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "SEO Optimization",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#DEA517", "#EEEEEE", "#000000"],
+    "fonts": ["Instrument Sans"],
+    "desktopScreenShots": [
+      "/projects/luxehaven/desktop/screenshot 1.webp",
+      "/projects/luxehaven/desktop/screenshot 2.webp",
+      "/projects/luxehaven/desktop/screenshot 3.webp",
+      "/projects/luxehaven/desktop/screenshot 4.webp",
+      "/projects/luxehaven/desktop/screenshot 5.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/luxehaven/mobile/screenshot (1).webp",
+      "/projects/luxehaven/mobile/screenshot (2).webp",
+      "/projects/luxehaven/mobile/screenshot (3).webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "With Luxehaven, we delivered a high-quality website that aligns with their premium brand. Our expertise in design, development, and SEO helped create a platform that stands out and drives business growth."
+  },
+  "Curious": {
+    "name": "Curious",
+    "url": "https://curious-oy5w.onrender.com/",
+    "release": "2024",
+    "tools": "10",
+    "duration": "2",
+    "type": "Blog",
+    "projectLogo": "/projects/curious/logo.svg",
+    "projectCover": "/projects/curious/desktop/screen-3.webp",
+    "projectThumbnail": "/projects/curious/lp.webp",
+    "projectHeader": "Curious is a sleek and modern blogging platform designed to enhance the reading experience with a clean UI and seamless navigation. As a web design and development agency, we crafted this project to deliver a visually appealing and user-friendly interface.",
+    "projectProblem": "Many blogging platforms lack an intuitive design, making it difficult for users to focus on reading and exploring content. We wanted to solve this by creating an elegant and distraction-free environment that enhances engagement.",
+    "projectSolution": "We designed and developed Curious with a strong focus on usability and aesthetics. We implemented a minimalist yet functional UI, ensuring a smooth reading experience with easy navigation and well-structured content display.",
+    "approach": [
+      "Conducting research on user preferences and reading habits to optimize the design.",
+      "Developing a responsive and visually appealing layout that adapts to different devices.",
+      "Ensuring a seamless experience by focusing on performance, typography, and content organization."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "SEO",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#080906", "#EEEEEE", "#FFB224"],
+    "fonts": ["Space Grotesk", ["Inter"]],
+    "desktopScreenShots": [
+      "/projects/curious/desktop/screen-1.webp",
+      "/projects/curious/desktop/screen-2.webp",
+      "/projects/curious/desktop/screen-3.webp",
+      "/projects/curious/desktop/screen-4.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/curious/mobile/screenshot (1).webp",
+      "/projects/curious/mobile/screenshot (2).webp",
+      "/projects/curious/mobile/screenshot (3).webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "Curious is a testament to our expertise in web design and development. By combining elegant visuals with a smooth user experience, we created a platform that makes reading enjoyable and effortless."
+  },
+  "Sneakerly": {
+    "name": "Sneakerly",
+    "url": "https://sneakerly.infinityfreeapp.com/",
+    "release": "2024",
+    "tools": "12",
+    "duration": "3",
+    "type": "E-commerce",
+    "projectLogo": "/projects/sneakerly/logo.svg",
+    "projectCover": "/projects/sneakerly/desktop/screen 1.webp",
+
+    "projectThumbnail": "/projects/sneakerly/lp.webp",
+    "projectHeader": "Sneakerly is a modern and stylish e-commerce platform designed for sneaker enthusiasts. We built a high-performing online store that offers a smooth shopping experience with a sleek and responsive design.",
+    "projectProblem": "Sneakerly needed a website that could showcase their exclusive sneaker collections while providing an intuitive and seamless shopping experience for customers. Speed, aesthetics, and functionality were crucial for success.",
+    "projectSolution": "We developed Sneakerly using WordPress and WooCommerce to ensure flexibility, easy content management, and scalability. The website features an eye-catching landing page, smooth navigation, and a fast checkout process.",
+    "approach": [
+      "Designing a visually appealing and high-converting landing page to attract sneaker lovers.",
+      "Integrating WooCommerce for a seamless and secure shopping experience.",
+      "Optimizing for speed and mobile responsiveness to enhance user engagement."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "SEO",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#7797BB", "#191A1F", "#FFFFFF"],
+    "fonts": ["Montserrat", "Poppins"],
+    "desktopScreenShots": [
+      "/projects/sneakerly/desktop/screen 1.webp",
+      "/projects/sneakerly/desktop/screen 2.webp",
+      "/projects/sneakerly/desktop/screen 3.webp",
+      "/projects/sneakerly/desktop/screen 4.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/sneakerly/mobile/screen 1.webp",
+      "/projects/sneakerly/mobile/screen 2.webp",
+      "/projects/sneakerly/mobile/screen 3.webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "Sneakerly is a high-performance e-commerce platform that offers a smooth and engaging shopping experience. Our expertise in web design, WooCommerce, and performance optimization made it a success."
+  },
+  "Asimmobillier": {
+    "name": "Asimmobillier",
+    "url": "https://asimmobilier.net/",
+    "release": "2024",
+    "tools": "8",
+    "duration": "3",
+    "type": "Real Estate",
+    "projectLogo": "/projects/asimmobilier/logo.webp",
+    "projectCover": "/projects/asimmobilier/desktop/screen 1.webp",
+    "projectThumbnail": "/projects/asimmobilier/lp.webp",
+    "projectHeader": "Asimmobillier is a website we made for selling and renting properties like houses, apartments, and more. It's accessible, simple, and allows users to easily browse through property listings and view key details.",
+    "projectProblem": "Asimmobillier needed a simple and user-friendly website to display property listings, making it easy for users to browse available homes and apartments for rent or sale. The site needed to be functional and visually appealing while remaining easy to use.",
+    "projectSolution": "We designed and developed a sleek and accessible website that allows users to explore properties freely, view their characteristics, and contact sellers or agents directly. The design was kept simple to ensure an intuitive user experience.",
+    "approach": [
+      "Focusing on simplicity and ease of use to enhance the browsing experience.",
+      "Creating a clean, modern design that presents property listings in an organized and attractive way.",
+      "Ensuring mobile responsiveness and quick loading times for optimal performance."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "Web Maintenance",
+        "serviceIcon": "/services provided/gear.svg"
+      },
+      {
+        "serviceTitle": "SEO",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#FEC004", "#222222", "#FFFFFF"],
+    "fonts": ["Poppins"],
+    "desktopScreenShots": [
+      "/projects/asimmobilier/desktop/screen 1.webp",
+      "/projects/asimmobilier/desktop/screen 2.webp",
+      "/projects/asimmobilier/desktop/screen 3.webp",
+      "/projects/asimmobilier/desktop/screen 4.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/asimmobilier/mobile/screen-1.webp",
+      "/projects/asimmobilier/mobile/screen-2.webp",
+      "/projects/asimmobilier/mobile/screen-3.webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "Asimmobillier is a user-friendly platform that allows potential buyers and renters to easily explore property listings. By keeping the design simple and intuitive, we created a platform that enhances user engagement and satisfaction."
+  },
+  "ZaydPortfolio": {
+    "name": "Zayd's Portfolio",
+    "url": "https://zaydinani.onrender.com/",
+    "release": "2023",
+    "tools": "10",
+    "duration": "2",
+    "type": "Portfolio",
+    "projectLogo": "/projects/zayd's portfolio/LOGO3.webp",
+    "projectCover": "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_.webp",
+    "projectThumbnail": "/projects/zayd's portfolio/lp.png",
+    "projectHeader": "Zayd Inani's portfolio is a modern and dynamic showcase of web development expertise, designed to highlight projects with a sleek UI and seamless user experience. Crafted with a focus on clarity and performance, this website reflects a blend of creativity, technical skills, and a passion for clean, efficient design.",
+    "projectProblem": "Many portfolio websites struggle to effectively showcase a developer's skills and projects in a visually engaging and structured way. We aimed to solve this by creating a clean, interactive, and performance-optimized platform that highlights expertise while ensuring a seamless user experience.",
+    "projectSolution": "We designed and developed this portfolio with a focus on clarity, performance, and interactivity. By implementing a sleek, modern UI with smooth animations and an intuitive layout, we ensured that visitors can easily explore projects, skills, and experiences. Additionally, we optimized the site for SEO, enhancing visibility on search engines and making it easier for potential clients and employers to discover it.",
+    "approach": [
+      "Analyzing portfolio design trends and user expectations to create an engaging and professional showcase.",
+      "Developing a responsive and interactive layout that provides a smooth browsing experience across all devices.",
+      "Implementing SEO best practices to improve discoverability and performance, ensuring the portfolio ranks well on search engines."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "Web Maintenance",
+        "serviceIcon": "/services provided/gear.svg"
+      },
+      {
+        "serviceTitle": "SEO",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#5552ff", "#101010", "#efefef"],
+    "fonts": ["Poppins", ["Inter"]],
+    "desktopScreenShots": [
+      "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_.webp",
+      "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_ (1).webp",
+      "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_ (2).webp",
+      "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_ (3).webp",
+      "/projects/zayd's portfolio/desktop/zaydinani.onrender.com_ (4).webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/zayd's portfolio/mobile/zaydinani.onrender.com_.webp",
+      "/projects/zayd's portfolio/mobile/zaydinani.onrender.com_ (2).webp",
+      "/projects/zayd's portfolio/mobile/zaydinani.onrender.com_ (1).webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "This portfolio website showcases our expertise in web design, development, and SEO. By combining a modern aesthetic with seamless functionality, we created a platform that effectively presents the developer's skills while ensuring optimal visibility on search engines."
+  },
+  "Madina": {
+    "name": "Madina",
+    "url": "https://madina.infinityfreeapp.com/",
+    "release": "2024",
+    "tools": "10",
+    "duration": "2",
+    "type": "E-commerce",
+    "projectLogo": "/projects/madina/madina.webp",
+    "projectCover": "/projects/madina/desktop/1.webp",
+    "projectThumbnail": "/projects/madina/lp.webp",
+    "projectHeader": "Madina is a modern and interactive restaurant website designed to enhance the dining experience with seamless reservation and ordering features. With a sleek, intuitive design, it allows users to easily browse the menu, reserve a table, and place orders for pickup, all while enjoying a smooth and user-friendly interface.",
+    "projectProblem": "Many restaurant websites lack a streamlined user experience for reservations and online ordering, which can make the process confusing or inconvenient for customers. The goal of Madina was to create a clear, simple platform that allows users to quickly view the menu, book a table, and place orders, all within a few clicks.",
+    "projectSolution": "Madina was developed with a focus on user convenience and modern design. The website features an easy-to-navigate menu, table reservation functionality, and an intuitive ordering system. By incorporating smooth transitions, a responsive design, and clear calls-to-action, we ensured a smooth and enjoyable experience for users. The site is also optimized for SEO to ensure visibility and easy discovery by potential customers.",
+    "approach": [
+      "Researching best practices for restaurant websites to enhance user experience and improve engagement with features like reservations and online ordering.",
+      "Developing an intuitive, responsive layout that ensures customers can easily browse the menu, reserve a table, and place orders from any device.",
+      "Optimizing the website for fast load times, SEO, and performance, ensuring that customers can access the site smoothly and that it ranks well on search engines."
+    ],
+    "servicesProvided": [
+      {
+        "serviceTitle": "Web Design",
+        "serviceIcon": "/services provided/Sidebar.svg"
+      },
+      {
+        "serviceTitle": "Web Development",
+        "serviceIcon": "/services provided/Code.svg"
+      },
+      {
+        "serviceTitle": "SEO",
+        "serviceIcon": "/services provided/ChartLine.svg"
+      }
+    ],
+    "colors": ["#FFF3CF", "#004332", "#BFC7A7"],
+    "fonts": ["Merriweather ", ["Sans"]],
+    "desktopScreenShots": [
+      "/projects/madina/desktop/1.webp",
+      "/projects/madina/desktop/2.webp",
+      "/projects/madina/desktop/3.webp",
+      "/projects/madina/desktop/4.webp",
+      "/projects/madina/desktop/5.webp",
+      "/projects/madina/desktop/6.webp",
+      "/projects/madina/desktop/7.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/madina/mobile/1.webp",
+      "/projects/madina/mobile/2.webp",
+      "/projects/madina/mobile/3.webp"
+    ],
+    "images": ["/image (1).jpg", "/image (2).jpg", "/image (3).jpg"],
+    "firstConclusion": "The Madina restaurant website exemplifies our expertise in web design, development, and user experience. By integrating seamless table reservation and ordering functionality with a modern, responsive design, we created a platform that enhances the dining experience while ensuring ease of use for customers. The website’s performance and SEO optimization make it easily discoverable, improving visibility and customer engagement."
+  }
+}

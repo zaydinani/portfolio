@@ -1,0 +1,15 @@
+{
+  "_todo": "TODO: placeholder. Update this whenever your focus changes, and keep updatedAt current (YYYY-MM).",
+  "updatedAt": "2026-10",
+  "building": [
+    { "label": "Trading Discipline OS, an open-source trading journal", "href": "/products/trading-discipline-os" },
+    { "label": "Reading Companion, a mobile app for tracking books", "href": "/products/reading-companion" }
+  ],
+  "reading": [
+    { "label": "Deep Work by Cal Newport", "href": "/writings/books/deep-work" }
+  ],
+  "learning": [
+    { "label": "React Native, for the Reading Companion app" },
+    { "label": "Writing more regularly" }
+  ]
+}

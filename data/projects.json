@@ -1,0 +1,311 @@
+{
+  "DirarTravel": {
+    "name": "DirarTravel",
+    "url": "#",
+    "type": "Travel Agency",
+    "projectLogo": "/projects/DirarTravel/logo1-3.png",
+    "projectCover": "/projects/DirarTravel/desktop/1.png",
+    "projectThumbnail": "/projects/DirarTravel/lp1.jpg",
+    "projectHeader": "Dirar Travel Agency is a modern and professional booking platform designed for a Moroccan travel agency. The website allows travelers to explore and book curated national and international tours and activities. The project involved a full redesign of the existing website, along with custom development work to tailor the booking and enquiry experience to the agency's specific needs.",
+    "projectProblem": "Dirar Travel already had a website, but it was built on an old template, cluttered with unnecessary content, and painfully slow some pages took minutes to load. On top of that, it had no SEO foundation, so it wasn't bringing in any organic traffic. The agency wasn't happy with how outdated and clunky it looked either.",
+    "approach": [
+      "Rebuilt the site from scratch with a modern, streamlined design",
+      "Cleaned up and removed unnecessary content to dramatically improve load times",
+      "Set up SEO fundamentals so the site could start ranking and attracting organic visitors",
+      "Built a simple way for the agency to manage tours and bookings directly through the website"
+    ],
+    "servicesProvided": ["Web Redesign", "Web Development", "SEO Optimization"],
+    "desktopScreenShots": [
+      "/projects/DirarTravel/desktop/1.png",
+      "/projects/DirarTravel/desktop/2.png",
+      "/projects/DirarTravel/desktop/3.png",
+      "/projects/DirarTravel/desktop/4.png",
+      "/projects/DirarTravel/desktop/5.png",
+      "/projects/DirarTravel/desktop/6.png"
+    ],
+    "phoneScreenshots": [
+      "/projects/DirarTravel/mobile/1.png",
+      "/projects/DirarTravel/mobile/2.png",
+      "/projects/DirarTravel/mobile/3.png"
+    ],
+    "firstConclusion": "Since the redesign, visitors are spending more time on the site, and the agency told us the number of bookings coming through the website has gone up substantially along with a much simpler way to manage tours and orders day to day."
+  },
+  "LaCentraleExpress": {
+    "name": "LaCentraleExpress",
+    "url": "#",
+    "type": "Insurance Service",
+    "projectLogo": "/projects/lacentraleexpress/1 (1).jpg",
+    "projectCover": "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (1).png",
+    "projectThumbnail": "/projects/lacentraleexpress/1.jpg",
+    "projectHeader": "LaCentraleExpress is a modern and professional website designed for a financial services company. The platform offers users a seamless experience to explore services like credit consolidation, insurance, and financial advice.",
+    "projectProblem": "LaCentraleExpress didn't have a website at all. The company needed one built from scratch to give clients a clear, professional way to understand their credit and insurance services online.",
+    "approach": [
+      "Designed and built a full website from the ground up",
+      "Presented complex financial services in clear, simple language",
+      "Ensured mobile responsiveness and fast loading times"
+    ],
+    "servicesProvided": ["Web Design", "Web Development", "SEO Optimization"],
+    "desktopScreenShots": [
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (1).png",
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (2).png",
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (3).png",
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (4).png",
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (5).png",
+      "/projects/lacentraleexpress/desktop/lacentraleexpress.fr_ (6).png"
+    ],
+    "phoneScreenshots": [
+      "/projects/lacentraleexpress/mobile/lacentraleexpress.fr_ (10).png",
+      "/projects/lacentraleexpress/mobile/lacentraleexpress.fr_ (11).png",
+      "/projects/lacentraleexpress/mobile/lacentraleexpress.fr_assurance_rachat-decredit_ (1).png"
+    ],
+    "firstConclusion": "LaCentraleExpress now has a professional web presence that clearly communicates their services to potential clients, replacing having no online presence at all."
+  },
+  "Asimmobillier": {
+    "name": "Asimmobillier",
+    "url": "https://asimmobilier.net/",
+    "type": "Real Estate",
+    "projectLogo": "/projects/asimmobilier/logo.webp",
+    "projectCover": "/projects/asimmobilier/desktop/screen 1.webp",
+    "projectThumbnail": "/projects/asimmobilier/lp.webp",
+    "projectHeader": "Asimmobillier is a website we made for selling and renting properties like houses, apartments, and more. It's accessible, simple, and allows users to easily browse through property listings and view key details.",
+    "projectProblem": "This real estate agent was managing every property listing through desktop files, with no easy way to organize them or show them to clients on the go.",
+    "approach": [
+      "Built a property database the agent can manage and update himself",
+      "Designed a clean way to present listings and photos directly to clients",
+      "Optimized the site for SEO to help attract organic traffic"
+    ],
+    "servicesProvided": [
+      "Web Design",
+      "Web Development",
+      "Web Maintenance",
+      "SEO"
+    ],
+    "desktopScreenShots": [
+      "/projects/asimmobilier/desktop/screen 1.webp",
+      "/projects/asimmobilier/desktop/screen 2.webp",
+      "/projects/asimmobilier/desktop/screen 3.webp",
+      "/projects/asimmobilier/desktop/screen 4.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/asimmobilier/mobile/screen-1.webp",
+      "/projects/asimmobilier/mobile/screen-2.webp",
+      "/projects/asimmobilier/mobile/screen-3.webp"
+    ],
+    "firstConclusion": "The agent told us his work has become noticeably faster and more organized since moving his listings online instead of managing them through desktop files and the site has also started bringing in organic traffic through search."
+  },
+  "LaDecusa": {
+    "name": "LaDecusa",
+    "url": "#",
+    "type": "Restaurant",
+    "projectLogo": "/projects/ladecusa/",
+    "projectCover": "/projects/ladecusa/desktop/1.png",
+    "projectThumbnail": "/projects/ladecusa/thumbnail.jpg",
+    "projectHeader": "La Decusa is an elegant and minimalistic design concept created for a modern restaurant, including a full brand identity. The concept includes a sleek landing page, a dedicated Menu page, as well as About and Contact pages, making it easy for visitors to explore the restaurant's offerings and connect effortlessly.",
+    "projectProblem": "La Decusa wanted a website design and full brand identity for their restaurant but hadn't settled on a design direction, and were considering building it with a different developer.",
+    "approach": [
+      "Designed a full brand identity, including logo and color palette",
+      "Designed a complete website concept landing page, menu, about, and contact pages",
+      "Delivered the design ready to hand off for development"
+    ],
+    "servicesProvided": ["Branding", "UI/UX Design"],
+    "desktopScreenShots": [
+      "/projects/ladecusa/desktop/1.png",
+      "/projects/ladecusa/desktop/2.png",
+      "/projects/ladecusa/desktop/3.png",
+      "/projects/ladecusa/desktop/4.png",
+      "/projects/ladecusa/desktop/5.png",
+      "/projects/ladecusa/desktop/6.png",
+      "/projects/ladecusa/desktop/7.png",
+      "/projects/ladecusa/desktop/8.png",
+      "/projects/ladecusa/desktop/9.png",
+      "/projects/ladecusa/desktop/10.png",
+      "/projects/ladecusa/desktop/11.png",
+      "/projects/ladecusa/desktop/12.png",
+      "/projects/ladecusa/desktop/13.png"
+    ],
+    "phoneScreenshots": [
+      "/projects/ladecusa/mobile/1.png",
+      "/projects/ladecusa/mobile/2.png",
+      "/projects/ladecusa/mobile/3.png"
+    ],
+    "firstConclusion": "The restaurant loved the brand identity and design we delivered."
+  },
+  "GoSafar": {
+    "name": "GoSafar",
+    "url": "#",
+    "type": "Travel Agency",
+    "projectLogo": "NEEDS FIX currently points to /projects/madina/",
+    "projectCover": "/projects/gosafar/desktop/screen1.png",
+    "projectThumbnail": "/projects/gosafar/thumbnail.jpg",
+    "projectHeader": "GoSafar is a vibrant, concept website designed for a modern travel agency. The goal was to create an engaging online platform that inspires adventure and makes it easy for users to explore travel packages, discover destinations, and plan their next journey with confidence.",
+    "projectProblem": "This concept project was for a travel agency that wanted a beautiful, visually engaging website to showcase their trips and destinations.",
+    "approach": [
+      "Designed a vibrant, adventure-focused layout",
+      "Built an easy way to browse travel packages and destinations",
+      "Ensured a smooth, responsive experience across devices"
+    ],
+    "servicesProvided": ["UI/UX Design"],
+    "desktopScreenShots": [
+      "/projects/gosafar/desktop/screen1.png",
+      "/projects/gosafar/desktop/screen2.png",
+      "/projects/gosafar/desktop/screen3.png",
+      "/projects/gosafar/desktop/screen4.png",
+      "/projects/gosafar/desktop/screen5.png",
+      "/projects/gosafar/desktop/screen6.png"
+    ],
+    "phoneScreenshots": [
+      "/projects/gosafar/mobile/1.png",
+      "/projects/gosafar/mobile/2.png",
+      "/projects/gosafar/mobile/3.png"
+    ],
+    "firstConclusion": "GoSafar is a concept project showing how we'd design a visually engaging site for a travel agency looking to stand out."
+  },
+  "Aelo": {
+    "name": "Aelo",
+    "url": "#",
+    "type": "Real Estate",
+    "projectLogo": "NEEDS FIX currently points to /projects/madina/",
+    "projectCover": "/projects/Aelo/desktop/1.png",
+    "projectThumbnail": "/projects/Aelo/1.jpg",
+    "projectHeader": "Aelo is a sleek, concept website built for a real estate company that specializes in selling and renting apartments and houses. The platform was designed to reflect professionalism and trust while offering users a seamless browsing experience, from property listings to related services like property management and interior design.",
+    "projectProblem": "This concept project imagines a real estate company needing a way to showcase listings and related services property management, renovation, interior design in one professional, trustworthy platform.",
+    "approach": [
+      "Designed a clean, organized way to present property listings",
+      "Built out sections for related services alongside listings",
+      "Ensured mobile responsiveness and fast performance"
+    ],
+    "servicesProvided": ["UI/UX Design"],
+    "desktopScreenShots": [
+      "/projects/Aelo/desktop/1.png",
+      "/projects/Aelo/desktop/2.png",
+      "/projects/Aelo/desktop/3.png",
+      "/projects/Aelo/desktop/4.png",
+      "/projects/Aelo/desktop/5.png",
+      "/projects/Aelo/desktop/6.png"
+    ],
+    "phoneScreenshots": [
+      "/projects/Aelo/mobile/1.png",
+      "/projects/Aelo/mobile/2.png",
+      "/projects/Aelo/mobile/3.png"
+    ],
+    "firstConclusion": "Aelo is a concept project showing how we'd approach a real estate company that wants listings and related services presented together professionally."
+  },
+  "AdVolt": {
+    "name": "AdVolt",
+    "url": "#",
+    "type": "Digital Marketing Agency",
+    "projectLogo": "NEEDS FIX currently points to /projects/madina/",
+    "projectCover": "/projects/Advolt/desktop/1.png",
+    "projectThumbnail": "/projects/Advolt/1.jpg",
+    "projectHeader": "A clean, concept landing page design for AdVolt, a digital marketing agency. Focused on clarity, trust, and conversion from a bold hero section to social proof, a service breakdown, and an easy-to-follow client journey.",
+    "projectProblem": "This concept project was for a digital marketing agency that wanted a single landing page to clearly show their brand and services.",
+    "approach": [
+      "Designed a bold hero section built to convert",
+      "Structured a clear breakdown of services and social proof",
+      "Built an easy-to-follow client journey from landing to contact"
+    ],
+    "servicesProvided": ["UI/UX Design"],
+    "desktopScreenShots": [
+      "/projects/Advolt/desktop/1.png",
+      "/projects/Advolt/desktop/2.png",
+      "/projects/Advolt/desktop/3.png",
+      "/projects/Advolt/desktop/4.png",
+      "/projects/Advolt/desktop/5.png",
+      "/projects/Advolt/desktop/6.png"
+    ],
+    "phoneScreenshots": [
+      "/projects/Advolt/mobile/1.png",
+      "/projects/Advolt/mobile/2.png",
+      "/projects/Advolt/mobile/3.png"
+    ],
+    "firstConclusion": "AdVolt is a concept landing page showing how we'd position a marketing agency for clarity and conversion."
+  },
+  "Madina": {
+    "name": "Madina",
+    "url": "https://madina.infinityfreeapp.com/",
+    "type": "Restaurant",
+    "projectLogo": "/projects/madina/madina.webp",
+    "projectCover": "/projects/madina/desktop/1.webp",
+    "projectThumbnail": "/projects/madina/lp.webp",
+    "projectHeader": "Madina is a concept restaurant website designed to enhance the dining experience with visual, ad-ready menu presentation alongside a reservation and ordering system. With a sleek, intuitive design, it allows users to browse the menu, reserve a table, and place orders for pickup, all within a smooth, user-friendly interface.",
+    "projectProblem": "This concept project imagines a restaurant that needed an ad-ready way to show off its meals, along with a simple system for online table booking and pickup orders.",
+    "approach": [
+      "Designed a visual menu presentation built to work well as ad creative",
+      "Built an online table reservation system",
+      "Added an online ordering flow for pickup"
+    ],
+    "servicesProvided": ["Web Design", "Web Development", "SEO"],
+    "desktopScreenShots": [
+      "/projects/madina/desktop/1.webp",
+      "/projects/madina/desktop/2.webp",
+      "/projects/madina/desktop/3.webp",
+      "/projects/madina/desktop/4.webp",
+      "/projects/madina/desktop/5.webp",
+      "/projects/madina/desktop/6.webp",
+      "/projects/madina/desktop/7.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/madina/mobile/1.webp",
+      "/projects/madina/mobile/2.webp",
+      "/projects/madina/mobile/3.webp"
+    ],
+    "firstConclusion": "Madina is a concept project showing how we'd approach a restaurant that needs both an ad-ready menu presentation and a working booking and ordering system."
+  },
+  "Sneakerly": {
+    "name": "Sneakerly",
+    "url": "https://sneakerly.infinityfreeapp.com/",
+    "type": "E-commerce",
+    "projectLogo": "/projects/sneakerly/logo.svg",
+    "projectCover": "/projects/sneakerly/desktop/screen 1.webp",
+    "projectThumbnail": "/projects/sneakerly/lp.webp",
+    "projectHeader": "Sneakerly is a concept e-commerce platform designed for sneaker enthusiasts. We built a high-performing online store that offers a smooth shopping experience with a sleek and responsive design.",
+    "projectProblem": "This concept project was for a small entrepreneur looking to start an online shoe store from scratch.",
+    "approach": [
+      "Built a full e-commerce store using WordPress and WooCommerce",
+      "Designed a modern, sneaker-focused storefront",
+      "Set up a smooth, secure checkout flow"
+    ],
+    "servicesProvided": ["Web Design", "Web Development", "SEO"],
+    "desktopScreenShots": [
+      "/projects/sneakerly/desktop/screen 1.webp",
+      "/projects/sneakerly/desktop/screen 2.webp",
+      "/projects/sneakerly/desktop/screen 3.webp",
+      "/projects/sneakerly/desktop/screen 4.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/sneakerly/mobile/screen 1.webp",
+      "/projects/sneakerly/mobile/screen 2.webp",
+      "/projects/sneakerly/mobile/screen 3.webp"
+    ],
+    "firstConclusion": "Sneakerly is a concept e-commerce build showing how we'd set up a new entrepreneur with a store ready to start selling online."
+  },
+  "Luxehaven": {
+    "name": "Luxehaven",
+    "url": "https://luxehaven.infinityfreeapp.com/",
+    "type": "Furniture Store",
+    "projectLogo": "/projects/luxehaven/logo.svg",
+    "projectCover": "/projects/luxehaven/desktop/screenshot 1.webp",
+    "projectThumbnail": "/projects/luxehaven/lp.webp",
+    "projectHeader": "Luxehaven is a sleek, concept landing page designed for a furniture store, built to showcase their products and services for use in ad campaigns.",
+    "projectProblem": "This concept project was for a furniture store that wanted a clean landing page to show off their products and services, mainly for driving ad traffic.",
+    "approach": [
+      "Designed a visually elegant landing page suited to paid ad traffic",
+      "Highlighted products and services with a premium feel",
+      "Ensured a fast, responsive experience across devices"
+    ],
+    "servicesProvided": ["Web Design", "Web Development", "SEO Optimization"],
+    "desktopScreenShots": [
+      "/projects/luxehaven/desktop/screenshot 1.webp",
+      "/projects/luxehaven/desktop/screenshot 2.webp",
+      "/projects/luxehaven/desktop/screenshot 3.webp",
+      "/projects/luxehaven/desktop/screenshot 4.webp",
+      "/projects/luxehaven/desktop/screenshot 5.webp"
+    ],
+    "phoneScreenshots": [
+      "/projects/luxehaven/mobile/screenshot (1).webp",
+      "/projects/luxehaven/mobile/screenshot (2).webp",
+      "/projects/luxehaven/mobile/screenshot (3).webp"
+    ],
+    "firstConclusion": "Luxehaven is a concept landing page showing how we'd position a furniture store's products for paid ad campaigns."
+  }
+}

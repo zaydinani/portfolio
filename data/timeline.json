@@ -1,0 +1,17 @@
+{
+  "_todo": "TODO: placeholder timeline. Every date, school and milestone here is made up; replace with your real ones.",
+  "entries": [
+    { "track": "education", "date": "2016-09", "title": "High school", "subtitle": "Science track (placeholder school)" },
+    { "track": "education", "date": "2019-06", "title": "High school diploma", "subtitle": "Baccalaureate, sciences" },
+    { "track": "education", "date": "2019-09", "title": "Started university", "subtitle": "Bachelor's in computer science (placeholder university)" },
+    { "track": "education", "date": "2021-06", "title": "Second year completed", "subtitle": "Focus on software engineering and databases" },
+    { "track": "education", "date": "2022-07", "title": "Bachelor's degree", "subtitle": "Computer science", "description": "Final project: a booking system for a local business." },
+
+    { "track": "building", "date": "2018-02", "title": "Started learning to code", "description": "HTML, CSS and a lot of tutorials in the evenings." },
+    { "track": "building", "date": "2019-03", "title": "First small project", "description": "A website for a family friend's shop." },
+    { "track": "building", "date": "2020-05", "title": "First freelance client", "description": "A landing page and booking form for a local restaurant." },
+    { "track": "building", "date": "2021-02", "title": "First Next.js project", "description": "Moved from templates to building sites and apps from scratch." },
+    { "track": "building", "date": "2022-03", "title": "Co-founded Quasart", "description": "A small web studio building websites and apps for businesses." },
+    { "track": "building", "date": "2025-10", "title": "Started building my own products", "description": "Trading Discipline OS and Reading Companion, built in the open." }
+  ]
+}

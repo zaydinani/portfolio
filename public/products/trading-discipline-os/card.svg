@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder card image. Replace with a real screenshot or product image (16:10). -->
+  <rect width="1600" height="1000" fill="#0F172A"/>
+  <rect x="260" y="180" width="1080" height="640" rx="28" fill="#111827" stroke="#F7F4EF" stroke-opacity=".25" stroke-width="4"/>
+  <g fill="#F7F4EF" font-size="34" font-weight="700"><text x="320" y="270">Before you enter</text></g>
+  <g font-size="28" fill="#F7F4EF" fill-opacity=".85">
+    <rect x="320" y="320" width="40" height="40" rx="8" fill="#22C55E"/><text x="385" y="350">Setup matches my plan</text>
+    <rect x="320" y="390" width="40" height="40" rx="8" fill="#22C55E"/><text x="385" y="420">Risk is 1% or less</text>
+    <rect x="320" y="460" width="40" height="40" rx="8" fill="none" stroke="#F7F4EF" stroke-opacity=".5" stroke-width="4"/><text x="385" y="490">Not trading to win back a loss</text>
+  </g>
+  <path d="M860 700 960 600l80 50 120-160 120 90" fill="none" stroke="#22C55E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M860 720h420" stroke="#F7F4EF" stroke-opacity=".25" stroke-width="4"/>
+</svg>

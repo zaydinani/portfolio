@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder photo. Replace with a real photo (portrait, about 4:5). -->
+  <rect width="800" height="1000" fill="#22C55E"/>
+  <circle cx="290" cy="420" r="70" fill="#0F172A" fill-opacity=".8"/><circle cx="510" cy="420" r="70" fill="#0F172A" fill-opacity=".8"/><circle cx="400" cy="380" r="80" fill="#F7F4EF"/><path d="M180 720c0-90 50-150 110-150s110 60 110 150ZM400 720c0-90 50-150 110-150s110 60 110 150Z" fill="#0F172A" fill-opacity=".8"/>
+  <text x="400" y="900" text-anchor="middle" font-size="40" fill="#0F172A" fill-opacity=".7">Your team</text>
+</svg>

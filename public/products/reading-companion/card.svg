@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder card image. Replace with a real product image (16:10). -->
+  <rect width="1600" height="1000" fill="#EFEAE2"/>
+  <rect x="610" y="120" width="380" height="780" rx="56" fill="#0F172A"/>
+  <rect x="632" y="150" width="336" height="720" rx="40" fill="#F7F4EF"/>
+  <text x="662" y="225" font-size="30" font-weight="700" fill="#0F172A">My library</text>
+  <g>
+    <rect x="662" y="260" width="120" height="180" rx="10" fill="#22C55E"/>
+    <rect x="818" y="260" width="120" height="180" rx="10" fill="#0F172A"/>
+    <rect x="662" y="470" width="120" height="180" rx="10" fill="#6B7280"/>
+    <rect x="818" y="470" width="120" height="180" rx="10" fill="#22C55E" fill-opacity=".55"/>
+  </g>
+  <rect x="662" y="700" width="276" height="16" rx="8" fill="#E5E0D8"/><rect x="662" y="700" width="170" height="16" rx="8" fill="#22C55E"/>
+  <rect x="300" y="380" width="200" height="300" rx="14" fill="#F7F4EF" stroke="#0F172A" stroke-width="5" transform="rotate(-8 400 530)"/>
+  <rect x="1100" y="360" width="200" height="300" rx="14" fill="#0F172A" transform="rotate(7 1200 510)"/>
+</svg>

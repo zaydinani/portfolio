@@ -1,0 +1,76 @@
+[
+  {
+    "_todo": "TODO: placeholder product. Replace every field with the real details.",
+    "slug": "trading-discipline-os",
+    "name": "Trading Discipline OS",
+    "tagline": "An open-source trading journal and discipline tool for discretionary traders.",
+    "status": "Building",
+    "platform": "Web app",
+    "image": "/products/trading-discipline-os/card.svg",
+    "screenshots": [
+      "/products/trading-discipline-os/screen-1.svg",
+      "/products/trading-discipline-os/screen-2.svg"
+    ],
+    "whyIBuiltIt": [
+      "I trade on the side, and most of my bad days came from the same few mistakes: trading outside my plan, sizing up after a loss, and not writing anything down. Spreadsheets helped for a while, then I stopped filling them in.",
+      "The journals I tried were built around charts and statistics. I wanted something built around habits: a short checklist before each trade, an honest note after it, and a weekly review that takes ten minutes.",
+      "I'm building it in the open so other traders can use it for free and help shape it."
+    ],
+    "features": [
+      "A pre-trade checklist you write once and confirm before every entry",
+      "Quick trade logging with a short note on why you took it",
+      "Rule breaks tracked separately from wins and losses",
+      "A weekly review that shows which rules you kept and which you didn't",
+      "Your data stays yours: export everything as CSV at any time"
+    ],
+    "audience": "Discretionary traders who already have a plan but struggle to follow it consistently. Not built for automated or high-frequency trading.",
+    "roadmap": [
+      { "label": "Trade log and notes", "done": true },
+      { "label": "Pre-trade checklist", "done": true },
+      { "label": "Weekly review screen", "done": false },
+      { "label": "CSV import from common brokers", "done": false },
+      { "label": "Public beta", "done": false }
+    ],
+    "links": {
+      "repoUrl": "https://github.com/",
+      "waitlist": true
+    },
+    "relatedPosts": ["plan-an-mvp-without-overspending"]
+  },
+  {
+    "_todo": "TODO: placeholder product. Replace every field with the real details.",
+    "slug": "reading-companion",
+    "name": "Reading Companion",
+    "tagline": "A mobile app for tracking the books you read.",
+    "status": "Building",
+    "platform": "Mobile app",
+    "image": "/products/reading-companion/card.svg",
+    "screenshots": [
+      "/products/reading-companion/screen-1.svg",
+      "/products/reading-companion/screen-2.svg",
+      "/products/reading-companion/screen-3.svg"
+    ],
+    "whyIBuiltIt": [
+      "I read a lot, and I kept forgetting what I'd learned from books I finished only months ago. My notes were spread across a notes app, screenshots and the margins of paper books.",
+      "I wanted one quiet place to log what I'm reading, save a few notes as I go, and look back at the year without any social feed or reading challenges pushing me around."
+    ],
+    "features": [
+      "Add a book in seconds by searching or scanning the barcode",
+      "Track progress by page or percentage",
+      "Short notes and highlights saved per book",
+      "A simple yearly view of everything you've read"
+    ],
+    "audience": "People who read regularly and want to remember more of it, without turning reading into a competition.",
+    "roadmap": [
+      { "label": "Book search and library", "done": true },
+      { "label": "Notes per book", "done": false },
+      { "label": "Barcode scanning", "done": false },
+      { "label": "Yearly reading view", "done": false },
+      { "label": "Release on iOS and Android", "done": false }
+    ],
+    "links": {
+      "waitlist": true
+    },
+    "relatedPosts": []
+  }
+]

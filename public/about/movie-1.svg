@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- TODO: placeholder photo. Replace with a real photo (portrait, about 4:5). -->
+  <rect width="800" height="1000" fill="#EFEAE2"/>
+  <rect x="200" y="400" width="400" height="300" rx="16" fill="none" stroke="#0F172A" stroke-width="16"/><path d="m200 400 30-90h380l-30 90" fill="none" stroke="#0F172A" stroke-width="16" stroke-linejoin="round"/><path d="M370 490v120l100-60Z" fill="#22C55E"/>
+  <text x="400" y="900" text-anchor="middle" font-size="40" fill="#0F172A" fill-opacity=".7">Movie</text>
+</svg>
