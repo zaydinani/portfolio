@@ -1,0 +1,403 @@
+@import "tailwindcss";
+@import "../styles/theme.css";
+
+/* Lets components add a dark-only tweak with `dark:` when needed
+   (next-themes puts the `dark` class on <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tailwind tokens. The values live in styles/theme.css; this only gives them
+   class names, e.g. --color-surface -> bg-surface, text-surface, ring-surface. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-subtle: var(--subtle);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-on-accent: var(--on-accent);
+  --color-band: var(--band);
+  --color-band-fg: var(--band-fg);
+  --color-overlay: var(--overlay);
+  --color-danger: var(--danger);
+  --color-code-bg: var(--code-bg);
+  --color-code-fg: var(--code-fg);
+  --color-callout-bg: var(--callout-bg);
+  --color-callout-border: var(--callout-border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  --radius-btn: 7px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* Smooth color change while switching themes. The toggle adds this class for
+   a moment, so normal hover transitions stay untouched the rest of the time. */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition:
+      background-color 0.35s ease,
+      color 0.35s ease,
+      border-color 0.35s ease,
+      fill 0.35s ease,
+      stroke 0.35s ease,
+      box-shadow 0.35s ease !important;
+  }
+}
+
+/* Theme switch (components/theme-toggle.tsx): the thumb slides right and the
+   sun turns into a moon when <html> has the `dark` class. */
+.theme-thumb {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.dark .theme-thumb {
+  transform: translateX(20px);
+}
+.theme-sun,
+.theme-moon {
+  transition:
+    opacity 0.25s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.theme-moon {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.4);
+}
+.dark .theme-sun {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.4);
+}
+.dark .theme-moon {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-thumb,
+  .theme-sun,
+  .theme-moon {
+    transition: none;
+  }
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Visible focus ring for keyboard users, everywhere */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+button,
+[role="button"],
+summary {
+  cursor: pointer;
+}
+
+/* Green underline that slides in from the left on hover.
+   Works on a link itself, or on a child of a `.group` parent. */
+.link-slide {
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0% 2px;
+  padding-bottom: 3px;
+  transition: background-size 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.link-slide:hover,
+.group:hover .link-slide,
+.link-slide[data-active="true"] {
+  background-size: 100% 2px;
+}
+
+/* Bordered card with a soft lift on hover */
+.card {
+  border-radius: 0.75rem;
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s;
+}
+.card:hover,
+a:hover > .card,
+.group:hover .card {
+  transform: translateY(-4px);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--fg) 20%, transparent),
+    0 12px 28px -12px var(--shadow);
+}
+
+/* Images fade in once loaded (components/fade-image.tsx); the transform part
+   is for the gentle zoom on card hover. */
+.fade-img {
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-img {
+    transition: none;
+  }
+}
+
+/* First-visit intro (components/intro.tsx). Hidden unless the inline script
+   put `data-intro` on <html>. Total time: ~0.95s. */
+.intro {
+  display: none;
+}
+html[data-intro] .intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  pointer-events: none; /* never blocks the page */
+  animation: intro-out 0.35s ease 0.6s forwards;
+}
+.intro-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  animation: intro-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.intro-line {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--accent);
+  transform-origin: left center;
+  animation: intro-line 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+@keyframes intro-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes intro-line {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes intro-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* Interest icons in the About section (components/interests.tsx): a small
+   wiggle around their tilt plus a breathing green glow, each on its own timing. */
+@keyframes interest-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  25% {
+    transform: rotate(-7deg) translateY(-2px);
+  }
+  50% {
+    transform: rotate(0deg) translateY(-4px);
+  }
+  75% {
+    transform: rotate(7deg) translateY(-2px);
+  }
+}
+@keyframes interest-glow {
+  0%,
+  100% {
+    box-shadow: inset 0 0 0 1px var(--border-strong), 0 0 0 0 transparent;
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent),
+      0 0 22px -4px var(--accent-glow);
+    filter: drop-shadow(0 0 4px color-mix(in srgb, var(--accent) 50%, transparent));
+  }
+}
+.interest {
+  animation:
+    interest-wiggle var(--wiggle-speed, 3.5s) ease-in-out var(--wiggle-delay, 0s) infinite,
+    interest-glow calc(var(--wiggle-speed, 3.5s) * 1.3) ease-in-out var(--wiggle-delay, 0s) infinite;
+}
+
+/* Photo stacks on the About page (components/PhotoStack.tsx). The one place
+   that uses a real drop shadow, to look like prints on a table. */
+.photo-print {
+  transform: rotate(var(--tilt, 0deg));
+  box-shadow: 0 10px 24px -14px var(--shadow), 0 2px 6px -3px var(--shadow);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+.photo-stack li:hover,
+.photo-stack li:focus-within {
+  z-index: 20 !important;
+}
+.photo-print:hover,
+.photo-print:focus-visible {
+  transform: rotate(0deg) translateY(-6px) scale(1.04);
+  box-shadow: 0 18px 32px -14px var(--shadow), 0 0 0 2px var(--accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo-print {
+    transition: none;
+  }
+}
+
+/* Slow, gentle drift for the hero blob */
+@keyframes blob-drift {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(4deg) scale(1.03);
+  }
+}
+.blob {
+  animation: blob-drift 12s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .blob {
+    animation: none;
+  }
+}
+
+/* Hand-drawn scratch under the hero headline */
+@keyframes scratch-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.scratch path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: scratch-draw 0.9s 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Brief, gentle grow on a heading after jumping to it from the contents list */
+@keyframes heading-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.06);
+    color: var(--fg);
+  }
+}
+.heading-pulse {
+  transform-origin: left center;
+  animation: heading-pulse 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Long-form article typography for MDX content (blog, newsletter, reviews).
+   Headings, links, images, quotes, code blocks and callouts are styled in
+   components/mdx.tsx; this covers the plain elements. */
+.mdx {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--fg) 88%, transparent);
+}
+.mdx > :first-child {
+  margin-top: 0;
+}
+.mdx p {
+  margin-top: 1.25rem;
+}
+.mdx strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+.mdx ul,
+.mdx ol {
+  margin-top: 1.25rem;
+  padding-left: 1.4rem;
+}
+.mdx ul {
+  list-style: disc;
+}
+.mdx ol {
+  list-style: decimal;
+}
+.mdx li {
+  margin-top: 0.5rem;
+  padding-left: 0.25rem;
+}
+.mdx li::marker {
+  color: var(--accent);
+}
+.mdx ol li::marker {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+.mdx hr {
+  margin: 3rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+/* inline `code` (code inside blocks is styled by the <pre> component) */
+.mdx :not(pre) > code {
+  border-radius: 5px;
+  background: var(--subtle);
+  padding: 0.15em 0.4em;
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  color: var(--fg);
+}
+.mdx table {
+  margin-top: 1.75rem;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.mdx th,
+.mdx td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  text-align: left;
+}
+.mdx th {
+  color: var(--fg);
+  font-weight: 600;
+}
+.mdx .heading-link {
+  text-decoration: none;
+}

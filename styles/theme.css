@@ -1,0 +1,98 @@
+/* ==========================================================================
+   THEME: every color on the site lives in this file.
+
+   Change a value here and it changes everywhere. Components never use hex
+   codes; they use the Tailwind tokens mapped from these variables in
+   app/globals.css (e.g. `bg-bg`, `bg-surface`, `text-fg`, `text-muted`,
+   `border-border`, `bg-accent`).
+
+   :root  = light mode
+   .dark  = dark mode (toggled by the switch in the header; follows the
+            visitor's system setting until they choose)
+   ========================================================================== */
+
+:root {
+  /* Page background */
+  --bg: #f7f4ef;
+  /* Cards, popups, dropdowns: sits one step above the page */
+  --surface: #fbfaf7;
+  /* Card background on hover */
+  --surface-hover: #ffffff;
+  /* Quiet fills: image placeholders, pills, icon tiles, skeletons */
+  --subtle: #efeae2;
+
+  /* Main text and headings */
+  --fg: #0f172a;
+  /* Secondary text: excerpts, dates, labels */
+  --muted: #6b7280;
+
+  /* Hairline dividers (section lines, list rows, footer rule) */
+  --border: #e5e0d8;
+  /* Card and input outlines, a touch stronger than --border */
+  --border-strong: rgb(15 23 42 / 0.12);
+
+  /* Brand green: buttons, highlights, icons, underlines, large display text */
+  --accent: #22c55e;
+  /* Green for SMALL text on the light background (labels like "Featured").
+     #22c55e is too light to read at small sizes on cream, so this is darker. */
+  --accent-text: #15803d;
+  /* Text that sits on top of a green background (e.g. Subscribe button) */
+  --on-accent: #0f172a;
+  /* Soft green glow used for hover shadows and the contact panel */
+  --accent-glow: color-mix(in srgb, var(--accent) 55%, transparent);
+
+  /* The dark "band" sections (newsletter signup, SaaS block) */
+  --band: #0f172a;
+  --band-fg: #f7f4ef;
+
+  /* Dimmed backdrop behind popups and the image lightbox */
+  --overlay: rgb(15 23 42 / 0.45);
+  /* Color of the soft shadow when cards lift on hover */
+  --shadow: rgb(15 23 42 / 0.22);
+
+  /* Form error messages */
+  --danger: #b91c1c;
+
+  /* Code blocks inside articles */
+  --code-bg: #efeae2;
+  --code-fg: #0f172a;
+
+  /* Callout boxes inside articles */
+  --callout-bg: color-mix(in srgb, var(--accent) 9%, var(--surface));
+  --callout-border: var(--accent);
+}
+
+.dark {
+  --bg: #111418;
+  --surface: #171b21;
+  --surface-hover: #1d2229;
+  --subtle: #20262e;
+
+  /* Warm off-white, not pure white, to keep long reading comfortable */
+  --fg: #e8e4dc;
+  --muted: #9ba1ab;
+
+  --border: #262c35;
+  --border-strong: rgb(232 228 220 / 0.12);
+
+  --accent: #22c55e;
+  /* On the dark background the brand green is readable at any size */
+  --accent-text: #22c55e;
+  --on-accent: #0f172a;
+  --accent-glow: color-mix(in srgb, var(--accent) 40%, transparent);
+
+  /* A lifted panel rather than a darker one, so the band still stands out */
+  --band: #1a2029;
+  --band-fg: #e8e4dc;
+
+  --overlay: rgb(0 0 0 / 0.6);
+  --shadow: rgb(0 0 0 / 0.55);
+
+  --danger: #f87171;
+
+  --code-bg: #0c0f13;
+  --code-fg: #e8e4dc;
+
+  --callout-bg: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  --callout-border: var(--accent);
+}
