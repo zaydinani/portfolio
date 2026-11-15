@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <!-- Placeholder cover. Replace with your own image (any size, keep roughly 16:10). -->
+  <rect width="1600" height="1000" fill="#0F172A"/>
+  <g fill="none" stroke="#F7F4EF" stroke-width="6" opacity=".9">
+    <rect x="360" y="560" width="220" height="220" rx="20"/>
+    <rect x="620" y="400" width="220" height="380" rx="20"/>
+    <rect x="880" y="560" width="220" height="220" rx="20" stroke-dasharray="18 16" opacity=".5"/>
+    <rect x="1140" y="300" width="220" height="480" rx="20" stroke-dasharray="18 16" opacity=".5"/>
+  </g>
+  <rect x="360" y="560" width="220" height="220" rx="20" fill="#22C55E"/>
+  <rect x="620" y="400" width="220" height="380" rx="20" fill="#22C55E" opacity=".85"/>
+  <path d="M300 820h1120" stroke="#F7F4EF" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+</svg>

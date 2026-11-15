@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Helvetica, Arial, sans-serif">
+  <!-- Placeholder inline image used inside a blog post. -->
+  <rect width="1600" height="900" fill="#F7F4EF"/>
+  <g font-size="40" font-weight="700" fill="#0F172A">
+    <text x="140" y="170">Version one</text><text x="620" y="170">Next</text><text x="1100" y="170">Later</text>
+  </g>
+  <g stroke="#0F172A" stroke-width="5">
+    <rect x="140" y="220" width="400" height="560" rx="22" fill="#FFFFFF"/>
+    <rect x="620" y="220" width="400" height="560" rx="22" fill="#FFFFFF"/>
+    <rect x="1100" y="220" width="400" height="560" rx="22" fill="#FFFFFF" stroke-dasharray="16 14"/>
+  </g>
+  <g font-size="30" fill="#0F172A">
+    <rect x="175" y="260" width="330" height="80" rx="14" fill="#22C55E"/><text x="205" y="312">Book a table</text>
+    <rect x="175" y="360" width="330" height="80" rx="14" fill="#22C55E"/><text x="205" y="412">Confirm by email</text>
+    <rect x="175" y="460" width="330" height="80" rx="14" fill="#22C55E"/><text x="205" y="512">Staff sees bookings</text>
+    <rect x="655" y="260" width="330" height="80" rx="14" fill="#EFEAE2"/><text x="685" y="312">SMS reminders</text>
+    <rect x="655" y="360" width="330" height="80" rx="14" fill="#EFEAE2"/><text x="685" y="412">Deposits</text>
+    <rect x="1135" y="260" width="330" height="80" rx="14" fill="#EFEAE2" opacity=".6"/><text x="1165" y="312" fill="#6B7280">Loyalty points</text>
+    <rect x="1135" y="360" width="330" height="80" rx="14" fill="#EFEAE2" opacity=".6"/><text x="1165" y="412" fill="#6B7280">Mobile app</text>
+    <rect x="1135" y="460" width="330" height="80" rx="14" fill="#EFEAE2" opacity=".6"/><text x="1165" y="512" fill="#6B7280">Reviews widget</text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" font-family="Helvetica, Arial, sans-serif">
+  <!-- Placeholder book cover. Replace with a photo or scan of the real cover (2:3 works best). -->
+  <rect width="600" height="900" fill="#F7F4EF"/>
+  <rect x="0" y="0" width="22" height="900" fill="#0F172A" opacity=".12"/>
+  <rect x="70" y="120" width="80" height="10" rx="5" fill="#22C55E"/>
+  <text x="70" y="230" font-size="60" font-weight="700" fill="#0F172A">Don&#8217;t Make</text><text x="70" y="305" font-size="60" font-weight="700" fill="#0F172A">Me Think</text><rect x="70" y="420" width="300" height="190" rx="18" fill="none" stroke="#0F172A" stroke-width="7"/><path d="M70 465h300" stroke="#0F172A" stroke-width="7"/><path d="M300 560l70 26-30 12-12 30z" fill="#22C55E" stroke="#0F172A" stroke-width="5" stroke-linejoin="round"/>
+  <text x="70" y="760" font-size="26" fill="#0F172A" opacity=".75">Steve Krug</text>
+</svg>

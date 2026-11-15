@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" font-family="Helvetica, Arial, sans-serif">
+  <!-- Placeholder book cover. Replace with a photo or scan of the real cover (2:3 works best). -->
+  <rect width="600" height="900" fill="#0F172A"/>
+  <rect x="0" y="0" width="22" height="900" fill="#F7F4EF" opacity=".12"/>
+  <rect x="70" y="120" width="80" height="10" rx="5" fill="#22C55E"/>
+  <text x="70" y="230" font-size="72" font-weight="700" fill="#F7F4EF">Deep</text><text x="70" y="315" font-size="72" font-weight="700" fill="#F7F4EF">Work</text><g fill="none" stroke="#F7F4EF" stroke-width="6" opacity=".9"><circle cx="300" cy="560" r="60"/><circle cx="300" cy="560" r="110" opacity=".5"/><circle cx="300" cy="560" r="160" opacity=".25"/></g><circle cx="300" cy="560" r="22" fill="#22C55E"/>
+  <text x="70" y="760" font-size="26" fill="#F7F4EF" opacity=".75">Cal Newport</text>
+</svg>
