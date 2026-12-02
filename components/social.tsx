@@ -21,7 +21,7 @@ export function SocialLinks({ className = "" }: { className?: string }) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={name}
-              className="flex h-10 w-10 items-center justify-center rounded-full text-accent ring-1 ring-border-strong transition-all duration-300 hover:-translate-y-1 hover:bg-accent/15 hover:ring-accent hover:shadow-[0_8px_16px_-8px_var(--accent-glow)]"
+              className="group flex h-10 w-10 items-center justify-center rounded-full text-accent ring-1 ring-border-strong transition-all duration-300 hover:-translate-y-1 hover:bg-accent/15 hover:ring-accent hover:shadow-[0_8px_16px_-8px_var(--accent-glow)]"
             >
               <Icon />
             </a>

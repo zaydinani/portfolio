@@ -20,7 +20,7 @@ function Art({ children }: { children: ReactNode }) {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="transition-transform duration-500 ease-out group-hover:-rotate-3 group-hover:scale-105"
+      className="art"
       aria-hidden
     >
       {children}
@@ -34,46 +34,52 @@ const WebsiteArt = () => (
     <path d="M6 22h52" />
     <circle cx="12" cy="17" r="1.3" fill={outline} stroke="none" />
     <circle cx="17" cy="17" r="1.3" fill={outline} stroke="none" />
-    <rect x="12" y="28" width="20" height="16" rx="2" fill={green} />
-    <path d="M38 30h14M38 36h14M38 42h8" />
-    <path d="M48 46l16 6-7 3-3 7-6-16Z" fill={outline} />
+    <rect className="art-pop" x="12" y="28" width="20" height="16" rx="2" fill={green} />
+    <path className="art-type" pathLength={1} d="M38 30h14" />
+    <path className="art-type" pathLength={1} d="M38 36h14" />
+    <path className="art-type" pathLength={1} d="M38 42h8" />
+    <path className="art-cursor" d="M48 46l16 6-7 3-3 7-6-16Z" fill={outline} />
   </Art>
 );
 
 const SeoArt = () => (
   <Art>
-    <circle cx="30" cy="30" r="20" fill={fill} />
-    <path d="M45 45l17 17" strokeWidth="5" />
-    <path d="M19 38l8-8 6 5 9-11" stroke={green} strokeWidth="3.5" />
-    <path d="M36 24h6v6" stroke={green} strokeWidth="3.5" />
+    <g className="art-scan">
+      <circle cx="30" cy="30" r="20" fill={fill} />
+      <path d="M45 45l17 17" strokeWidth="5" />
+    </g>
+    <path className="art-draw" pathLength={1} d="M19 38l8-8 6 5 9-11" stroke={green} strokeWidth="3.5" />
+    <path className="art-arrow" d="M36 24h6v6" stroke={green} strokeWidth="3.5" />
   </Art>
 );
 
 const DesignArt = () => (
   <Art>
-    <path
-      d="M36 8C19 8 7 20 7 36s12 28 28 28c5 0 7-3 5-7s-1-8 5-8h8c8 0 12-5 12-12C65 19 52 8 36 8Z"
-      fill={fill}
-    />
-    <circle cx="22" cy="30" r="4" fill={green} />
-    <circle cx="34" cy="21" r="4" fill={outline} />
-    <circle cx="47" cy="27" r="4" fill="var(--muted)" />
-    <circle cx="23" cy="44" r="4" fill={green} opacity=".55" />
+    <g className="art-tilt">
+      <path
+        d="M36 8C19 8 7 20 7 36s12 28 28 28c5 0 7-3 5-7s-1-8 5-8h8c8 0 12-5 12-12C65 19 52 8 36 8Z"
+        fill={fill}
+      />
+      <circle className="art-dot" cx="22" cy="30" r="4" fill={green} />
+      <circle className="art-dot" cx="34" cy="21" r="4" fill={outline} />
+      <circle className="art-dot" cx="47" cy="27" r="4" fill="var(--muted)" />
+      <circle className="art-dot" cx="23" cy="44" r="4" fill={green} opacity=".55" />
+    </g>
   </Art>
 );
 
 const MoreArt = () => (
   <Art>
     <circle cx="36" cy="36" r="26" fill={fill} />
-    <path d="M36 24v24M24 36h24" stroke={green} strokeWidth="4" />
+    <path className="art-spin" d="M36 24v24M24 36h24" stroke={green} strokeWidth="4" />
   </Art>
 );
 
 export const SaasArt = () => (
-  <svg viewBox="0 0 72 72" width="72" height="72" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <path d="M36 10l26 12-26 12-26-12 26-12Z" fill={green} stroke={outline} />
-    <path d="M10 34l26 12 26-12" stroke="var(--band-fg)" />
-    <path d="M10 46l26 12 26-12" stroke="var(--band-fg)" />
+  <svg viewBox="0 0 72 72" width="72" height="72" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="art" aria-hidden>
+    <path className="art-lift" d="M36 10l26 12-26 12-26-12 26-12Z" fill={green} stroke={outline} />
+    <path className="art-mid" d="M10 34l26 12 26-12" stroke="var(--band-fg)" />
+    <path className="art-drop" d="M10 46l26 12 26-12" stroke="var(--band-fg)" />
   </svg>
 );
 
@@ -147,7 +153,7 @@ export function HelpSection({ footer }: { footer?: ReactNode } = {}) {
       <FadeIn className="mt-6">
         <div className="group flex flex-col gap-8 rounded-xl bg-band p-8 text-band-fg md:flex-row md:items-center md:justify-between md:p-10">
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:gap-8">
-            <div className="transition-transform duration-500 ease-out group-hover:-rotate-3 group-hover:scale-105">
+            <div>
               <SaasArt />
             </div>
             <div className="max-w-xl">

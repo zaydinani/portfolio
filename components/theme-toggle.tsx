@@ -1,14 +1,15 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useSyncExternalStore } from "react";
+import { useSyncExternalStore, type MouseEvent } from "react";
 
 // true on the client after hydration, false on the server (avoids a mismatch,
 // since the server can't know the visitor's theme)
 const noop = () => () => {};
 const useMounted = () => useSyncExternalStore(noop, () => true, () => false);
 
-/** Light/dark switch: a sliding thumb with a sun that turns into a moon.
+/** Light/dark switch: a sliding thumb with a sun that turns into a moon, and the
+ *  new theme spreading out from the switch like a bubble.
  *  Position and icon are driven by the `.dark` class in CSS (see globals.css),
  *  so it is already correct on first paint. */
 export function ThemeToggle() {
@@ -16,12 +17,42 @@ export function ThemeToggle() {
   const mounted = useMounted();
   const isDark = mounted && resolvedTheme === "dark";
 
-  const toggle = () => {
+  const toggle = (e: MouseEvent<HTMLButtonElement>) => {
+    const next = isDark ? "light" : "dark";
     const root = document.documentElement;
-    // Briefly fade all colors so the switch feels smooth rather than abrupt.
-    root.classList.add("theme-transition");
-    setTheme(isDark ? "light" : "dark");
-    window.setTimeout(() => root.classList.remove("theme-transition"), 400);
+    const button = e.currentTarget;
+
+    // Small springy bump on the switch itself.
+    button.classList.remove("toggle-bump");
+    void button.offsetWidth; // restart the animation
+    button.classList.add("toggle-bump");
+
+    const apply = () => {
+      root.classList.toggle("dark", next === "dark");
+      root.style.colorScheme = next;
+      setTheme(next);
+    };
+
+    // Browsers without the View Transitions API: a gentle color fade instead.
+    if (!document.startViewTransition) {
+      root.classList.add("theme-transition");
+      apply();
+      window.setTimeout(() => root.classList.remove("theme-transition"), 400);
+      return;
+    }
+
+    // The new theme grows out of the switch as a circle until it covers the page.
+    const r = button.getBoundingClientRect();
+    const x = r.left + r.width / 2;
+    const y = r.top + r.height / 2;
+    const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+    const transition = document.startViewTransition(apply);
+    transition.ready.then(() => {
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        { duration: 700, easing: "cubic-bezier(0.65, 0, 0.35, 1)", pseudoElement: "::view-transition-new(root)" },
+      );
+    });
   };
 
   return (
