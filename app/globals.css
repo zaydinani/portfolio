@@ -690,15 +690,34 @@ html[data-intro] .intro {
   }
 }
 
-/* Contact panel glow (components/mouse-glow.tsx): follows the mouse, and
-   breathes slowly on its own. --gx / --gy are set from the pointer position. */
+/* Contact panel glow (components/mouse-glow.tsx): a street lamp. The soft
+   light stays in the bottom-right corner; only its beam turns toward the mouse
+   (--beam-angle), and gets a little brighter while the mouse is over the box
+   (--beam-strength). Everything is blurred so there are no hard edges. */
 .mouse-glow {
   background: radial-gradient(
-    42% 60% at var(--gx, 90%) var(--gy, 110%),
+    42% 60% at 90% 110%,
     color-mix(in srgb, var(--accent) 20%, transparent),
     transparent 70%
   );
   animation: glow-breathe 5s ease-in-out infinite;
+}
+.glow-beam {
+  position: absolute;
+  left: 90%;
+  top: 110%;
+  width: 115%;
+  height: 70%;
+  transform-origin: 0 50%;
+  transform: translateY(-50%) rotate(var(--beam-angle, -150deg));
+  background: radial-gradient(
+    ellipse 100% 50% at 0% 50%,
+    color-mix(in srgb, var(--accent) 22%, transparent),
+    color-mix(in srgb, var(--accent) 8%, transparent) 45%,
+    transparent 75%
+  );
+  filter: blur(28px);
+  opacity: var(--beam-strength, 0.55);
 }
 @keyframes glow-breathe {
   0%,
