@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 import { NewsletterForm } from "./forms";
 import { FadeIn } from "./fade-in";
+import { MouseGlow } from "./mouse-glow";
 import { SocialLinks } from "./social";
 import { Button, Container, Label } from "./ui";
 
@@ -17,12 +18,8 @@ export function ContactCta({
     <Container className="py-24">
       <FadeIn>
         <div className="relative overflow-hidden rounded-[2rem] bg-surface px-7 py-14 ring-1 ring-border-strong md:px-14 md:py-20">
-          {/* soft green glow in the corner */}
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0"
-            style={{ background: "radial-gradient(60% 80% at 90% 110%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%)" }}
-          />
+          {/* soft green glow that follows the mouse */}
+          <MouseGlow />
           <div className="relative">
             <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
               {title}
@@ -51,7 +48,7 @@ export function ContactCta({
 
 export function NewsletterBand({
   title = "One short email. Every two weeks.",
-  text = "Practical notes on building digital products that bring in customers. No fluff.",
+  text = "A short letter about what I'm building, what I'm learning, and one thing worth your time.",
 }: {
   title?: string;
   text?: string;

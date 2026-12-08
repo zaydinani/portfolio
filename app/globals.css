@@ -315,13 +315,13 @@ html[data-intro] .intro {
     transform: translate(0, 0) rotate(0deg) scale(1);
   }
   25% {
-    transform: translate(2%, -2%) rotate(6deg) scale(1.03);
+    transform: translate(4.5%, -4.5%) rotate(7deg) scale(1.055);
   }
   50% {
-    transform: translate(-1%, 2%) rotate(-3deg) scale(0.98);
+    transform: translate(-3.5%, 4.5%) rotate(-4deg) scale(0.955);
   }
   75% {
-    transform: translate(-2%, -1%) rotate(4deg) scale(1.02);
+    transform: translate(-4.5%, -3.5%) rotate(5deg) scale(1.045);
   }
 }
 .blob {
@@ -664,5 +664,48 @@ html[data-intro] .intro {
   30% {
     transform: scale(1.25);
     filter: drop-shadow(0 0 4px var(--accent));
+  }
+}
+
+/* Services: mobile apps. A notification slides in and the screen scrolls. */
+.art-notify {
+  opacity: 0;
+  transform: translateY(-8px);
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.group:hover .art-notify,
+.group:focus-visible .art-notify {
+  opacity: 1;
+  transform: translateY(0);
+}
+.group:hover .art-scroll,
+.group:focus-visible .art-scroll {
+  animation: art-scroll 1.4s ease-in-out;
+}
+@keyframes art-scroll {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+/* Contact panel glow (components/mouse-glow.tsx): follows the mouse, and
+   breathes slowly on its own. --gx / --gy are set from the pointer position. */
+.mouse-glow {
+  background: radial-gradient(
+    42% 60% at var(--gx, 90%) var(--gy, 110%),
+    color-mix(in srgb, var(--accent) 20%, transparent),
+    transparent 70%
+  );
+  animation: glow-breathe 5s ease-in-out infinite;
+}
+@keyframes glow-breathe {
+  0%,
+  100% {
+    opacity: 0.75;
+  }
+  50% {
+    opacity: 1;
   }
 }

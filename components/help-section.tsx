@@ -68,6 +68,28 @@ const DesignArt = () => (
   </Art>
 );
 
+const MobileArt = () => (
+  <Art>
+    <rect x="20" y="6" width="32" height="60" rx="6" fill={fill} />
+    <path d="M32 11h8" />
+    <clipPath id="mobile-screen">
+      <rect x="23" y="15" width="26" height="44" rx="2" />
+    </clipPath>
+    <g clipPath="url(#mobile-screen)">
+      <g className="art-scroll">
+        <rect x="26" y="20" width="20" height="10" rx="2" fill={green} />
+        <path d="M26 36h20M26 41h14M26 48h20M26 53h10M26 60h20M26 65h14" />
+      </g>
+    </g>
+    <g className="art-notify">
+      <rect x="27" y="14" width="34" height="10" rx="5" fill={outline} stroke="none" />
+      <circle cx="33" cy="19" r="2.2" fill={green} stroke="none" />
+      <path d="M38 19h17" stroke={fill} strokeWidth="2" />
+    </g>
+    <circle cx="36" cy="61" r="1.6" fill={outline} stroke="none" />
+  </Art>
+);
+
 const MoreArt = () => (
   <Art>
     <circle cx="36" cy="36" r="26" fill={fill} />
@@ -86,7 +108,7 @@ export const SaasArt = () => (
 const items = [
   {
     title: "Website development",
-    text: "Our clients get around 30% more customers once their business is online with a site built to convert visitors into enquiries.",
+    text: "Business websites, online stores, personal sites, dashboards and web apps. Our clients get around 30% more customers once they're online with a site built to turn visitors into enquiries.",
     art: WebsiteArt,
     column: 0,
   },
@@ -103,10 +125,16 @@ const items = [
     column: 0,
   },
   {
+    title: "Mobile apps",
+    text: "Apps for iOS and Android: for your customers to book, order or collect rewards, or for running your business itself, like stock management, orders and staff schedules.",
+    art: MobileArt,
+    column: 1,
+  },
+  {
     title: "...and more",
     text: "Booking, ordering, automation. Tell me what slows your business down and we'll fix it.",
     art: MoreArt,
-    column: 1,
+    column: 0,
   },
 ];
 

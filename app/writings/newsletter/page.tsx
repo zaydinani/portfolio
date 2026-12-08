@@ -7,7 +7,7 @@ import { formatDate, getAllPosts, issueLabel } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Newsletter",
-  description: "One short email every two weeks: what we built, what worked, and what didn't.",
+  description: "A short letter every two weeks about what I'm building, what I'm learning, and one thing worth your time.",
 };
 
 export default function NewsletterPage() {
@@ -22,7 +22,7 @@ export default function NewsletterPage() {
         <FadeIn>
           <Label>Writings · Newsletter</Label>
           <p className="mt-4 max-w-xl text-lg text-muted">
-            Every two weeks I share one idea from the work: what we built, what worked, and what didn&apos;t.
+            Every two weeks: what I&apos;m building, what I&apos;m learning, and one thing worth your time.
             Here are past issues.
           </p>
         </FadeIn>

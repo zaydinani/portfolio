@@ -18,10 +18,11 @@ import { getSummaries } from "@/lib/content";
 
 const heroWords = [
   "digital products",
-  "web development",
+  "mobile apps",
   "web apps",
   "SaaS tools",
-  "online services",
+  "dashboards",
+  "online stores",
 ];
 
 export default function Home() {

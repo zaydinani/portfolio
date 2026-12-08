@@ -79,7 +79,7 @@ export function NewsletterPopup() {
             <h2 id="newsletter-popup-title" className="mt-3 text-2xl font-semibold tracking-tight">
               Get one short email, every two weeks.
             </h2>
-            <p className="mt-2 text-sm text-muted">Practical notes on growing your business online. No fluff.</p>
+            <p className="mt-2 text-sm text-muted">A short letter on what I&apos;m building and learning, plus one thing worth your time.</p>
             <div className="mt-6">
               <NewsletterForm />
             </div>

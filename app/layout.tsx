@@ -4,6 +4,7 @@ import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
 import { Intro, introScript } from "@/components/intro";
 import { NewsletterPopup } from "@/components/newsletter-popup";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { ThemeProvider } from "@/components/theme-provider";
 import { site } from "@/lib/site";
 import { siteConfig } from "@/lib/site-config";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main className="flex-1">{children}</main>
           <Footer />
           <NewsletterPopup />
+          <ScrollToTop />
         </ThemeProvider>
       </body>
     </html>

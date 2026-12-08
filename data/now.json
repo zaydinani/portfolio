@@ -1,15 +1,38 @@
 {
   "_todo": "TODO: placeholder. Update this whenever your focus changes, and keep updatedAt current (YYYY-MM).",
-  "updatedAt": "2026-10",
+  "updatedAt": "2026-12",
   "building": [
-    { "label": "Trading Discipline OS, an open-source trading journal", "href": "/products/trading-discipline-os" },
-    { "label": "Reading Companion, a mobile app for tracking books", "href": "/products/reading-companion" }
+    {
+      "label": "Trading Discipline OS, an open-source trading journal",
+      "href": "/products/trading-discipline-os"
+    },
+    {
+      "label": "A mobile app for tracking reading habits",
+      "href": "/products/reading-companion"
+    },
+    {
+      "label": "A SaaS idea I'll share soon"
+    },
+    {
+      "label": "Useful Claude AI agents that do some of my work for me"
+    }
   ],
   "reading": [
-    { "label": "Deep Work by Cal Newport", "href": "/writings/books/deep-work" }
+    {
+      "label": "Think and Grow Rich by Napoleon Hill"
+    }
+  ],
+  "playing": [
+    {
+      "label": "Shadow of the Tomb Raider"
+    }
   ],
   "learning": [
-    { "label": "React Native, for the Reading Companion app" },
-    { "label": "Writing more regularly" }
+    {
+      "label": "Using AI better, for agents, coding and everything else"
+    },
+    {
+      "label": "React Native"
+    }
   ]
 }

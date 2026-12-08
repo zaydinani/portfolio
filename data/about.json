@@ -1,32 +1,85 @@
 {
   "_todo": "TODO: placeholder about-page content and photos. Replace the text with your own and the images in /public/about with real photos.",
   "intro": [
-    "I'm Zayd. I build websites and apps, and I co-run Quasart, a small web studio that works with businesses that want to grow.",
+    "I build websites and apps, and I co-run Quasart, a small web studio that works with businesses that want to grow.",
     "I started teaching myself to code while I was still in school, and I never really stopped. Most of what I know came from building things for real people with real deadlines.",
-    "No jargon and no padding. I like clear work, honest advice, and results you can measure."
+    "No jargon and no padding. I like clear work, honest advice, and results you can measure.",
+    "I make things, break things, and write about both right here."
   ],
   "interests": "Away from the desk, I'm a big fan of movies, books and anime, and there's almost always music playing. I play a few games too. Good stories are where a lot of my best ideas come from.",
   "photos": {
     "intro": [
-      { "src": "/about/me-1.svg", "alt": "Placeholder: portrait", "caption": "Me, 2025" },
-      { "src": "/about/me-2.svg", "alt": "Placeholder: at my desk", "caption": "The desk" },
-      { "src": "/about/me-3.svg", "alt": "Placeholder: with the Quasart team", "caption": "Team day" },
-      { "src": "/about/me-4.svg", "alt": "Placeholder: travelling", "caption": "Somewhere new" }
+      {
+        "src": "/about/me-1.svg",
+        "alt": "Placeholder: portrait",
+        "caption": "Me, 2025"
+      },
+      {
+        "src": "/about/me-2.svg",
+        "alt": "Placeholder: at my desk",
+        "caption": "The desk"
+      },
+      {
+        "src": "/about/me-3.svg",
+        "alt": "Placeholder: with the Quasart team",
+        "caption": "Team day"
+      },
+      {
+        "src": "/about/me-4.svg",
+        "alt": "Placeholder: travelling",
+        "caption": "Somewhere new"
+      }
     ],
     "games": [
-      { "src": "/about/game-1.svg", "alt": "Placeholder: a game I like", "caption": "Game one" },
-      { "src": "/about/game-2.svg", "alt": "Placeholder: a game I like", "caption": "Game two" },
-      { "src": "/about/game-3.svg", "alt": "Placeholder: a game I like", "caption": "Game three" }
+      {
+        "src": "/about/game-1.svg",
+        "alt": "Placeholder: a game I like",
+        "caption": "Game one"
+      },
+      {
+        "src": "/about/game-2.svg",
+        "alt": "Placeholder: a game I like",
+        "caption": "Game two"
+      },
+      {
+        "src": "/about/game-3.svg",
+        "alt": "Placeholder: a game I like",
+        "caption": "Game three"
+      }
     ],
     "movies": [
-      { "src": "/about/movie-1.svg", "alt": "Placeholder: a movie I like", "caption": "Movie one" },
-      { "src": "/about/movie-2.svg", "alt": "Placeholder: a movie I like", "caption": "Movie two" },
-      { "src": "/about/movie-3.svg", "alt": "Placeholder: a movie I like", "caption": "Movie three" }
+      {
+        "src": "/about/movie-1.svg",
+        "alt": "Placeholder: a movie I like",
+        "caption": "Movie one"
+      },
+      {
+        "src": "/about/movie-2.svg",
+        "alt": "Placeholder: a movie I like",
+        "caption": "Movie two"
+      },
+      {
+        "src": "/about/movie-3.svg",
+        "alt": "Placeholder: a movie I like",
+        "caption": "Movie three"
+      }
     ],
     "books": [
-      { "src": "/about/book-1.svg", "alt": "Placeholder: a book I like", "caption": "Book one" },
-      { "src": "/about/book-2.svg", "alt": "Placeholder: a book I like", "caption": "Book two" },
-      { "src": "/about/book-3.svg", "alt": "Placeholder: a book I like", "caption": "Book three" }
+      {
+        "src": "/about/book-1.svg",
+        "alt": "Placeholder: a book I like",
+        "caption": "Book one"
+      },
+      {
+        "src": "/about/book-2.svg",
+        "alt": "Placeholder: a book I like",
+        "caption": "Book two"
+      },
+      {
+        "src": "/about/book-3.svg",
+        "alt": "Placeholder: a book I like",
+        "caption": "Book three"
+      }
     ]
   }
 }
