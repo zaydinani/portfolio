@@ -53,12 +53,26 @@ export function Nav() {
     };
   }, [open]);
 
-  // Close the mobile menu on Escape.
+  // While the mobile menu is open: lock the page behind it, close on Escape,
+  // and close if the screen grows to the desktop layout.
   useEffect(() => {
     if (!mobileOpen) return;
+    // Lock <html> only: also locking <body> would make it the scroll box and
+    // push the sticky header (and this menu) off screen.
+    const root = document.documentElement;
+    const prevRoot = root.style.overflow;
+    root.style.overflow = "hidden";
+
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMobileOpen(false);
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const onResize = () => desktop.matches && setMobileOpen(false);
     document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    desktop.addEventListener("change", onResize);
+    return () => {
+      root.style.overflow = prevRoot;
+      document.removeEventListener("keydown", onKey);
+      desktop.removeEventListener("change", onResize);
+    };
   }, [mobileOpen]);
 
   return (
@@ -160,7 +174,7 @@ export function Nav() {
           {mobileOpen && (
             <motion.div
               id="mobile-menu"
-              className="absolute inset-x-0 top-full h-[calc(100dvh-75px)] overflow-y-auto border-t border-border bg-bg lg:hidden"
+              className="absolute inset-x-0 top-full h-[calc(100dvh-75px)] overflow-y-auto overscroll-contain border-t border-border bg-bg lg:hidden"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}

@@ -66,7 +66,7 @@ export default function Home() {
               less busywork.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <Button href="/showcase">View Showcase</Button>
+              <Button href="/work">View my work</Button>
               <Button href="/contact" variant="ghost">
                 Contact
               </Button>
