@@ -28,7 +28,7 @@ function Art({ children }: { children: ReactNode }) {
   );
 }
 
-const WebsiteArt = () => (
+export const WebsiteArt = () => (
   <Art>
     <rect x="6" y="12" width="52" height="40" rx="5" fill={fill} />
     <path d="M6 22h52" />
@@ -42,7 +42,7 @@ const WebsiteArt = () => (
   </Art>
 );
 
-const SeoArt = () => (
+export const SeoArt = () => (
   <Art>
     <g className="art-scan">
       <circle cx="30" cy="30" r="20" fill={fill} />
@@ -53,7 +53,7 @@ const SeoArt = () => (
   </Art>
 );
 
-const DesignArt = () => (
+export const DesignArt = () => (
   <Art>
     <g className="art-tilt">
       <path
@@ -68,7 +68,7 @@ const DesignArt = () => (
   </Art>
 );
 
-const MobileArt = () => (
+export const MobileArt = () => (
   <Art>
     <rect x="20" y="6" width="32" height="60" rx="6" fill={fill} />
     <path d="M32 11h8" />

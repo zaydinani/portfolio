@@ -11,6 +11,7 @@ export type QuasartPlacement =
   | "work-page"
   | "work-detail"
   | "about-page"
+  | "how-i-work"
   | "contact"
   | "footer";
 

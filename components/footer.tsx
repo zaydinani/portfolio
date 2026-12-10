@@ -14,6 +14,7 @@ export function Footer() {
         </div>
         <ul className="space-y-2.5">
           <li><Link href="/work" className="link-slide text-muted transition-colors hover:text-fg">Work</Link></li>
+          <li><Link href="/how-i-work" className="link-slide text-muted transition-colors hover:text-fg">How I work</Link></li>
           {writingsNav.map((item) => (
             <li key={item.href}>
               <Link href={item.href} className="link-slide text-muted transition-colors hover:text-fg">{item.label}</Link>

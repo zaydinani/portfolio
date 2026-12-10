@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => new URL(path, siteConfig.url).toString();
-  const pages = ["/", "/about", "/work", "/products", "/contact", "/writings/blog", "/writings/newsletter", "/writings/books"];
+  const pages = ["/", "/about", "/how-i-work", "/work", "/products", "/contact", "/writings/blog", "/writings/newsletter", "/writings/books"];
 
   return [
     ...pages.map((p) => ({ url: url(p) })),

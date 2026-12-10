@@ -1,0 +1,458 @@
+{
+  "_todo": "TODO: the process steps, promises and the \"trying\" list are generic placeholders; replace them with how you really work. Tools are real. A tool's \"icon\" is a Simple Icons name (simpleicons.org) or a path like /tools/x.svg; \"main\": true puts it in the Main stack.",
+  "intro": "No black boxes. Here is exactly how a project runs, what you can expect from me along the way, and the tools I use to build it.",
+  "process": [
+    {
+      "title": "Discovery call",
+      "time": "Day 1",
+      "text": "We talk about your business, your customers and what you want the project to change. I ask a lot of questions so nothing important gets missed.",
+      "deliverable": "A short summary of goals"
+    },
+    {
+      "title": "Plan and proposal",
+      "time": "Days 2–4",
+      "text": "I turn the call into a clear plan: what we build, in what order, how long it takes and what it costs. No surprises later.",
+      "deliverable": "Scope, timeline and price"
+    },
+    {
+      "title": "Design",
+      "time": "Week 1–2",
+      "text": "I design the key screens first so you can see and click through the result before any code is written. We adjust until it feels right.",
+      "deliverable": "Clickable design"
+    },
+    {
+      "title": "Build",
+      "time": "Week 2–5",
+      "text": "I build in small steps and share a live preview link you can open any time, so you watch the project come together instead of waiting for a reveal.",
+      "deliverable": "Live preview link"
+    },
+    {
+      "title": "Test and launch",
+      "time": "Final week",
+      "text": "Everything is checked on phones, tablets and computers, tuned for speed and search, then launched on your domain.",
+      "deliverable": "Your project, live"
+    },
+    {
+      "title": "Support and growth",
+      "time": "After launch",
+      "text": "I stay around after launch to fix issues, answer questions and help you improve things as your business grows.",
+      "deliverable": "Ongoing help"
+    }
+  ],
+  "expectations": [
+    {
+      "icon": "chat",
+      "title": "Clear communication",
+      "text": "Plain language, no jargon. You always know what is happening and why."
+    },
+    {
+      "icon": "calendar",
+      "title": "Weekly updates",
+      "text": "A short update every week with what got done and what comes next."
+    },
+    {
+      "icon": "eye",
+      "title": "Live previews",
+      "text": "A private link to the work in progress, so you can see it whenever you like."
+    },
+    {
+      "icon": "price",
+      "title": "Fixed, upfront pricing",
+      "text": "You know the price before we start. Changes are agreed together first."
+    },
+    {
+      "icon": "key",
+      "title": "You own everything",
+      "text": "The code, the design, the domain and the accounts are yours at the end."
+    },
+    {
+      "icon": "bolt",
+      "title": "Fast and found",
+      "text": "Every project is built to load quickly and be easy to find on Google."
+    }
+  ],
+  "services": [
+    {
+      "id": "web",
+      "label": "Websites",
+      "art": "website",
+      "summary": "Fast, modern websites and web apps that turn visitors into enquiries."
+    },
+    {
+      "id": "seo",
+      "label": "SEO",
+      "art": "seo",
+      "summary": "Getting your business found on Google by people already searching for it."
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "art": "design",
+      "summary": "Clean, trustworthy design that makes your brand easy to understand."
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile apps",
+      "art": "mobile",
+      "summary": "iOS and Android apps for your customers or for running your business."
+    }
+  ],
+  "tools": [
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs",
+      "main": true,
+      "category": "Framework",
+      "services": [
+        "web"
+      ],
+      "use": "My go-to for websites and web apps: fast pages that Google can read easily."
+    },
+    {
+      "name": "Express",
+      "icon": "express",
+      "main": true,
+      "category": "Backend",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Powers the server side: the logins, data and business logic behind your site or app."
+    },
+    {
+      "name": "React Native",
+      "icon": "react",
+      "main": true,
+      "category": "Framework",
+      "services": [
+        "mobile"
+      ],
+      "use": "One codebase for both iPhone and Android apps, which saves you time and money."
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb",
+      "main": true,
+      "category": "Database",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "A flexible database for apps whose data keeps growing and changing."
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql",
+      "main": true,
+      "category": "Database",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "A rock-solid database for orders, customers and anything that must stay exact."
+    },
+    {
+      "name": "HTML",
+      "icon": "html5",
+      "category": "Language",
+      "services": [
+        "web"
+      ],
+      "use": "The structure of every page, written cleanly so Google and screen readers understand it."
+    },
+    {
+      "name": "CSS",
+      "icon": "css",
+      "category": "Language",
+      "services": [
+        "web"
+      ],
+      "use": "Makes every page look right on phones, tablets and computers."
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript",
+      "category": "Language",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Brings pages to life: menus, forms, animations and live updates."
+    },
+    {
+      "name": "React",
+      "icon": "react",
+      "category": "Framework",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Builds the interactive parts, like dashboards, filters and booking forms."
+    },
+    {
+      "name": "Vue.js",
+      "icon": "vuedotjs",
+      "category": "Framework",
+      "services": [
+        "web"
+      ],
+      "use": "Used when a project already runs on Vue, so we build on what you have."
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs",
+      "category": "Runtime",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Runs the server, so the whole project speaks one language and stays simple."
+    },
+    {
+      "name": "PHP",
+      "icon": "php",
+      "category": "Language",
+      "services": [
+        "web"
+      ],
+      "use": "Runs many existing websites; I maintain and improve PHP projects."
+    },
+    {
+      "name": "Laravel",
+      "icon": "laravel",
+      "category": "Framework",
+      "services": [
+        "web"
+      ],
+      "use": "A solid PHP framework for custom business tools and dashboards."
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss",
+      "category": "Styling",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Keeps the design consistent and quick to change on every screen size."
+    },
+    {
+      "name": "Sass",
+      "icon": "sass",
+      "category": "Styling",
+      "services": [
+        "web"
+      ],
+      "use": "Keeps larger stylesheets organised, so design changes are quick and safe."
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql",
+      "category": "Database",
+      "services": [
+        "web"
+      ],
+      "use": "A reliable database behind many websites, including WordPress sites."
+    },
+    {
+      "name": "Strapi",
+      "icon": "strapi",
+      "category": "CMS",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Gives you a simple admin panel to edit your own content, no code needed."
+    },
+    {
+      "name": "WordPress",
+      "icon": "wordpress",
+      "category": "CMS",
+      "services": [
+        "web"
+      ],
+      "use": "For sites you want to update yourself, like blogs and business pages."
+    },
+    {
+      "name": "Elementor",
+      "icon": "elementor",
+      "category": "Page builder",
+      "services": [
+        "web",
+        "design"
+      ],
+      "use": "Visual editing on WordPress, so you can change layouts without code."
+    },
+    {
+      "name": "WooCommerce",
+      "icon": "woocommerce",
+      "category": "E-commerce",
+      "services": [
+        "web"
+      ],
+      "use": "Turns a WordPress site into a full online store."
+    },
+    {
+      "name": "Shopify",
+      "icon": "shopify",
+      "category": "E-commerce",
+      "services": [
+        "web"
+      ],
+      "use": "A complete, secure online store that's easy for you to run day to day."
+    },
+    {
+      "name": "Figma",
+      "icon": "figma",
+      "category": "Design",
+      "services": [
+        "design",
+        "web",
+        "mobile"
+      ],
+      "use": "Where every screen is designed and shared with you before it gets built."
+    },
+    {
+      "name": "Google Search Console",
+      "icon": "googlesearchconsole",
+      "category": "SEO",
+      "services": [
+        "seo"
+      ],
+      "use": "Shows how Google sees your site and which searches bring you visitors."
+    },
+    {
+      "name": "Google Analytics",
+      "icon": "googleanalytics",
+      "category": "Analytics",
+      "services": [
+        "seo",
+        "web"
+      ],
+      "use": "Measures visits and enquiries, so we know what works and what to improve."
+    },
+    {
+      "name": "Google Tag Manager",
+      "icon": "googletagmanager",
+      "category": "Analytics",
+      "services": [
+        "seo",
+        "web"
+      ],
+      "use": "Adds tracking for ads and conversions without slowing your site down."
+    },
+    {
+      "name": "Google Business Profile",
+      "icon": "googlemaps",
+      "category": "Local SEO",
+      "services": [
+        "seo"
+      ],
+      "use": "Gets your business onto Google Maps and local searches near you."
+    },
+    {
+      "name": "PageSpeed Insights",
+      "icon": "pagespeedinsights",
+      "category": "Performance",
+      "services": [
+        "seo",
+        "web"
+      ],
+      "use": "Checks that pages load fast, which matters to both visitors and Google."
+    },
+    {
+      "name": "Lighthouse",
+      "icon": "lighthouse",
+      "category": "Performance",
+      "services": [
+        "seo",
+        "web"
+      ],
+      "use": "Audits speed, accessibility and SEO before every launch."
+    },
+    {
+      "name": "Semrush",
+      "icon": "semrush",
+      "category": "SEO",
+      "services": [
+        "seo"
+      ],
+      "use": "Keyword research and tracking where you rank against competitors."
+    },
+    {
+      "name": "Ahrefs",
+      "category": "SEO",
+      "services": [
+        "seo"
+      ],
+      "use": "Finds the words your customers search for and who links to your competitors."
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "category": "Code",
+      "services": [
+        "web",
+        "mobile"
+      ],
+      "use": "Keeps every version of your code safe, with a full history of changes."
+    },
+    {
+      "name": "Notion",
+      "icon": "notion",
+      "category": "Planning",
+      "services": [
+        "web",
+        "seo",
+        "design",
+        "mobile"
+      ],
+      "use": "Holds the project plan, notes and progress you can check at any time."
+    },
+    {
+      "name": "Zoom",
+      "icon": "zoom",
+      "category": "Meetings",
+      "services": [
+        "web",
+        "seo",
+        "design",
+        "mobile"
+      ],
+      "use": "Calls for discovery, demos and check-ins, wherever you are."
+    },
+    {
+      "name": "Claude",
+      "icon": "claude",
+      "category": "AI",
+      "services": [
+        "web",
+        "seo",
+        "design",
+        "mobile"
+      ],
+      "use": "Helps with research, drafts and repetitive code, so more time goes to what matters."
+    },
+    {
+      "name": "ChatGPT",
+      "category": "AI",
+      "services": [
+        "web",
+        "seo",
+        "design",
+        "mobile"
+      ],
+      "use": "Quick research and brainstorming, alongside Claude."
+    }
+  ],
+  "trying": [
+    {
+      "name": "AI agents",
+      "note": "Small assistants that handle repetitive work for clients and for me."
+    },
+    {
+      "name": "React Native",
+      "note": "Going deeper on mobile apps for businesses."
+    }
+  ]
+}

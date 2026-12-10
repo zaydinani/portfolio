@@ -175,14 +175,21 @@ export function Nav() {
             <motion.div
               id="mobile-menu"
               className="absolute inset-x-0 top-full h-[calc(100dvh-75px)] overflow-y-auto overscroll-contain border-t border-border bg-bg lg:hidden"
-              initial={{ opacity: 0, y: -8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.2, ease: "easeOut" }}
+              // Unrolls down from the nav's bottom border to cover the screen.
+              initial={{ clipPath: "inset(0 0 100% 0)" }}
+              animate={{ clipPath: "inset(0 0 0% 0)" }}
+              exit={{ clipPath: "inset(0 0 100% 0)" }}
+              transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             >
               <ul className="px-6 py-3">
-                {mobileLinks.map((item) => (
-                  <li key={item.href}>
+                {mobileLinks.map((item, i) => (
+                  <motion.li
+                    key={item.href}
+                    initial={{ opacity: 0, y: -6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, transition: { duration: 0.15 } }}
+                    transition={{ duration: 0.35, delay: 0.12 + i * 0.035, ease: "easeOut" }}
+                  >
                     {item.href === writingsNav[0].href && (
                       <p className="pt-3 pb-1 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Writings</p>
                     )}
@@ -198,7 +205,7 @@ export function Nav() {
                         {item.label}
                       </span>
                     </Link>
-                  </li>
+                  </motion.li>
                 ))}
               </ul>
             </motion.div>

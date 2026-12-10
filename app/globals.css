@@ -728,3 +728,47 @@ html[data-intro] .intro {
     opacity: 1;
   }
 }
+
+/* ---- How I work page (components/how-i-work.tsx) ---- */
+
+/* Soft pulse around the current process step */
+.step-ping {
+  animation: step-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  z-index: -1;
+}
+@keyframes step-ping {
+  0% { transform: scale(1); opacity: 0.45; }
+  80%, 100% { transform: scale(1.7); opacity: 0; }
+}
+
+/* "What you can expect" icons: each plays a small move on card hover */
+.group:hover .exp-dots { animation: exp-dots 0.9s ease-in-out; }
+@keyframes exp-dots { 50% { transform: translateY(-1.5px); } }
+
+.exp-check { stroke-dasharray: 1; }
+.group:hover .exp-check { animation: art-type 0.5s ease-out both 0.1s; }
+
+.exp-pupil { transform-box: fill-box; transform-origin: center; }
+.group:hover .exp-pupil { animation: exp-look 1s ease-in-out; }
+@keyframes exp-look {
+  30% { transform: translateX(-2.5px); }
+  65% { transform: translateX(2.5px); }
+}
+
+.exp-swing { transform-box: view-box; transform-origin: 6px 6px; }
+.group:hover .exp-swing { animation: exp-swing 0.8s ease-in-out; }
+@keyframes exp-swing {
+  30% { transform: rotate(-10deg); }
+  65% { transform: rotate(6deg); }
+}
+
+.exp-turn { transform-box: view-box; transform-origin: 8px 15.5px; }
+.group:hover .exp-turn { animation: exp-turn 0.7s cubic-bezier(0.34, 1.56, 0.64, 1); }
+@keyframes exp-turn { 50% { transform: rotate(-25deg); } }
+
+.exp-zap { transform-box: fill-box; transform-origin: center; }
+.group:hover .exp-zap { animation: exp-zap 0.6s ease-in-out; }
+@keyframes exp-zap {
+  25% { transform: scale(1.15) rotate(-6deg); }
+  50% { transform: scale(0.95) rotate(4deg); }
+}

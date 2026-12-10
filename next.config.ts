@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/showcase", destination: "/work", permanent: true },
       { source: "/showcase/:slug", destination: "/work/:slug", permanent: true },
+      { source: "/uses", destination: "/how-i-work", permanent: true },
     ];
   },
   turbopack: {
